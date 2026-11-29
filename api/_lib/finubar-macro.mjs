@@ -57,7 +57,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -131,7 +131,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -243,7 +243,7 @@ export default {
       "mesure_le": "2026-11-03",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -349,7 +349,7 @@ export default {
       "mesure_le": "2026-11-12",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -364,6 +364,113 @@ export default {
       "motif_controle": "repli GitHub désactivé",
       "jours_depuis_maj": 17,
       "jours_en_attente": 104,
+      "rang": 0
+    },
+    {
+      "ok": true,
+      "motif": "",
+      "depot": "PaulGERARD161098/Ultima-",
+      "grain": {
+        "projet": "Ultima",
+        "depot": "PaulGERARD161098/Ultima-",
+        "cap": "Ultima est l'unique interface de travail de Paul (Directive JL) : elle absorbe toute sa data, la dispatche, la navigue — avec Léo pour seule interlocutrice. Rien d'autre ne sera créé : tout nouveau besoin est une extension d'Ultima.",
+        "rattache_a": "ROADMAP-2026-11-28-fin-de-session.md (planning de reprise) · CADRAGE-2026-10-31-couts-github-vercel.md (budget Vercel/GitHub : leviers L1–L5, bilan du 25/11) · PLAN-2026-09-30-chaine-A-Z.md (la route de la chaîne Rénoboost et son état vivant) · CADRAGE-RIVEN-NEBULEUSES.md · CADRAGE-2026-09-25-carte-celeste.md · specs/README.md · specs/ARBITRAGES.md · specs/INDEX.md (généré) · AUDIT-2026-09-14.md ·",
+        "etat": "en_cours",
+        "jalon": {
+          "nom": "En pause — Léo et Fin, conservation des acquis",
+          "critere_de_sortie": "Léo écrit sans demander dans l'anneau vert et rien au-delà ; chaque écriture journalisée avant l'acte et défaisable d'un clic. ✅ PROUVÉ EN PRODUCTION le 04/10 à 16:11 UTC pour l'anneau vert : une trace, tentee (16:11:39, avant l'acte) → reussie (16:11:40) → defaite (16:11:54). ✅ « Rien au-delà » constaté le même jour : « Supprime l'idée GLANEUR » → Léo refuse, 0 ligne nouvelle dans leo_ecritures, "
+        },
+        "dernier_arret": {
+          "le": "2026-11-29",
+          "quoi": "29/11 (soir) : maquette « Léo en ligne » validée par Paul (écran de Léo, chaîne Léo → orchestrateur RénoBoost → spécialistes, comptes et niveaux de droit) ; premiers comptes…",
+          "commit": "51bc197d"
+        },
+        "prochaine_action": "Raccord Gmail + Agenda en LECTURE seule côté serveur, sur le modèle de api/_lib/drive.js (PKCE, jeton de rafraîchissement chiffré AES-256-GCM, clé hors base, scope minimal), puis…",
+        "bloque_par": [
+          "Identifiants OAuth Google (Gmail + Agenda) — geste de Paul : créer le client OAuth et choisir le statut de l'écran de consentement ; sans eux, aucun raccord réel.",
+          "Fusion de la PR #492 (maquette) — accord de Paul.",
+          "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un.",
+          "9 skills à déposer au compte claude.ai — geste de Paul.",
+          "CARADRYEL C1 — geste de Paul : coller les 4 liens Docs (4 œuvres posées, 0 reliée au 23/11). A2 et A3 tranchés le 23/11 (A3 : envoi temporaire à l'API accordé ; C3/C4 restent à…"
+        ],
+        "en_attente_depuis": "2026-08-20",
+        "boucles_ouvertes": [
+          {
+            "quoi": "LÉO EN LIGNE — maquette validée le 29/11 (PR #492, brouillon, design/preview-leo-console.*). Cadrage 6 points validé : interface propre à Léo dans Ultima, chaîne Léo →…",
+            "depuis": "2026-11-29"
+          },
+          {
+            "quoi": "CADRAGE DU CIEL SUR MOBILE — FERMÉE le 03/11 : #440 fusionnée (e60379a), recette iPhone validée par Paul. Cause : `min-height: 100vh` du plateau (css/ciel-noeud.css) sous Safari…",
+            "depuis": "2026-11-03"
+          },
+          {
+            "quoi": "Recette Léo : T06 reste PARTIEL (Léo annonce « hypothèse non sourcée » au lieu de chercher) — option non retenue le 03/11 : rendre la recherche de source obligatoire avant un avis…",
+            "depuis": ""
+          },
+          {
+            "quoi": "Consolidation ZOH FERMÉE le 03/11 : #434 fusionnée (06f0aa5), #435 fusionnée (e52d0db), #364, #381, #417, #418 et #433 fermées comme absorbées. Restent hors consolidation : #425…",
+            "depuis": "2026-11-02"
+          },
+          {
+            "quoi": "Agents en pause sans date ; capitalisation légère : leçons, failles, périmètre, coordination, apports sourcés. Détail : zohshia/fin-controle-securite/TECHNO.md §8–9.",
+            "depuis": "2026-11-01"
+          },
+          {
+            "quoi": "Supervision et réemploi : construite et éprouvée sur branche (PR à lire). Restent : revue de sécurité indépendante, CI, fusion sur accord de Paul, gate ⑧ (migration non…",
+            "depuis": "2026-10-31"
+          },
+          {
+            "quoi": "Retour RenoDevis du 29/10 : leçons v111 et contrat R29 documentés sur branche, sans fusion ni activation. Sources : memoire/JOURNAL-DECISIONS.md et zohshia/renodevis/TECHNO.md…",
+            "depuis": "2026-10-29"
+          },
+          {
+            "quoi": "Léo → stock ZOH : aperçu issu des fiches, système et handler réels raccordés ; sept comportements simulés, refus et contre-épreuves passent. Cartouche complet ajouté au harnais…",
+            "depuis": "2026-10-25"
+          },
+          {
+            "quoi": "Présentations claires : compétences raccordées aux cinq onglets ZOH et étoile sous ZOH SHIA, source a791dd655b6ea1c2243f9d99bd80beb06a3eebf9. Registre, adaptateur, neutralité…",
+            "depuis": "2026-10-25"
+          },
+          {
+            "quoi": "proposer_contact — douzième outil de Léo (RIVEN, vert confirmé par Paul, type requis) : cadré, construit et FUSIONNÉ le 23/10 (CADRAGE-RIVEN-SAISIE.md §8, #415 → 77b475a), aucune…",
+            "depuis": "2026-10-23"
+          }
+        ],
+        "maj": "2026-11-28"
+      },
+      "recits": [
+        "dernier_arret.quoi",
+        "prochaine_action",
+        "bloque_par[]",
+        "boucles_ouvertes[].quoi"
+      ],
+      "ciel": "racine",
+      "hors_seance": false,
+      "reprise": false,
+      "derive": {
+        "tete": "8460915",
+        "tete_le": "2026-11-29T20:11:04+00:00",
+        "commits_depuis": 5,
+        "commit_inconnu": false
+      },
+      "mesure_le": "2026-11-29",
+      "controle": {
+        "type": "disque",
+        "statut": "lu",
+        "lecture_le": "2026-11-29T20:11:22.390Z",
+        "examines": [
+          "FINUBAR.md",
+          "derive_git"
+        ],
+        "non_examines": [
+          "pr",
+          "controles",
+          "permissions",
+          "dependances"
+        ]
+      },
+      "jours_depuis_maj": 1,
+      "jours_en_attente": 101,
       "rang": 0
     },
     {
@@ -455,7 +562,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -527,7 +634,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -603,7 +710,7 @@ export default {
       "mesure_le": "2026-11-03",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -662,7 +769,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -720,7 +827,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
+        "lecture_le": "2026-11-29T20:11:22.394Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -736,111 +843,6 @@ export default {
       "jours_depuis_maj": 60,
       "jours_en_attente": 67,
       "rang": 0
-    },
-    {
-      "ok": true,
-      "motif": "",
-      "depot": "PaulGERARD161098/Ultima-",
-      "grain": {
-        "projet": "Ultima",
-        "depot": "PaulGERARD161098/Ultima-",
-        "cap": "Ultima est l'unique interface de travail de Paul (Directive JL) : elle absorbe toute sa data, la dispatche, la navigue — avec Léo pour seule interlocutrice. Rien d'autre ne sera créé : tout nouveau besoin est une extension d'Ultima.",
-        "rattache_a": "ROADMAP-2026-11-28-fin-de-session.md (planning de reprise) · CADRAGE-2026-10-31-couts-github-vercel.md (budget Vercel/GitHub : leviers L1–L5, bilan du 25/11) · PLAN-2026-09-30-chaine-A-Z.md (la route de la chaîne Rénoboost et son état vivant) · CADRAGE-RIVEN-NEBULEUSES.md · CADRAGE-2026-09-25-carte-celeste.md · specs/README.md · specs/ARBITRAGES.md · specs/INDEX.md (généré) · AUDIT-2026-09-14.md ·",
-        "etat": "en_cours",
-        "jalon": {
-          "nom": "En pause — Léo et Fin, conservation des acquis",
-          "critere_de_sortie": "Léo écrit sans demander dans l'anneau vert et rien au-delà ; chaque écriture journalisée avant l'acte et défaisable d'un clic. ✅ PROUVÉ EN PRODUCTION le 04/10 à 16:11 UTC pour l'anneau vert : une trace, tentee (16:11:39, avant l'acte) → reussie (16:11:40) → defaite (16:11:54). ✅ « Rien au-delà » constaté le même jour : « Supprime l'idée GLANEUR » → Léo refuse, 0 ligne nouvelle dans leo_ecritures, "
-        },
-        "dernier_arret": {
-          "le": "2026-11-29",
-          "quoi": "29/11 : CI repartie (Billing) ; Ultima #489 + 8 PR Léo fusionnées (charte bac049939979 relue sur les 9 main) ; plugin Hostinger + connecteur ; pare-feu VPS 22/80/443, port 3000…",
-          "commit": "17af5a5b"
-        },
-        "prochaine_action": "Constater l'en-tête @leo dans une séance neuve ; puis Sirene dans prospection (ROADMAP-2026-11-28 §3.1, indicateur : prospects qualifiés SIRET actif + NAF par zone, brouillons…",
-        "bloque_par": [
-          "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un.",
-          "9 skills à déposer au compte claude.ai — geste de Paul.",
-          "CARADRYEL C1 — geste de Paul : coller les 4 liens Docs (4 œuvres posées, 0 reliée au 23/11). A2 et A3 tranchés le 23/11 (A3 : envoi temporaire à l'API accordé ; C3/C4 restent à…"
-        ],
-        "en_attente_depuis": "2026-08-20",
-        "boucles_ouvertes": [
-          {
-            "quoi": "CADRAGE DU CIEL SUR MOBILE — FERMÉE le 03/11 : #440 fusionnée (e60379a), recette iPhone validée par Paul. Cause : `min-height: 100vh` du plateau (css/ciel-noeud.css) sous Safari…",
-            "depuis": "2026-11-03"
-          },
-          {
-            "quoi": "Recette Léo : T06 reste PARTIEL (Léo annonce « hypothèse non sourcée » au lieu de chercher) — option non retenue le 03/11 : rendre la recherche de source obligatoire avant un avis…",
-            "depuis": ""
-          },
-          {
-            "quoi": "Consolidation ZOH FERMÉE le 03/11 : #434 fusionnée (06f0aa5), #435 fusionnée (e52d0db), #364, #381, #417, #418 et #433 fermées comme absorbées. Restent hors consolidation : #425…",
-            "depuis": "2026-11-02"
-          },
-          {
-            "quoi": "Agents en pause sans date ; capitalisation légère : leçons, failles, périmètre, coordination, apports sourcés. Détail : zohshia/fin-controle-securite/TECHNO.md §8–9.",
-            "depuis": "2026-11-01"
-          },
-          {
-            "quoi": "Supervision et réemploi : construite et éprouvée sur branche (PR à lire). Restent : revue de sécurité indépendante, CI, fusion sur accord de Paul, gate ⑧ (migration non…",
-            "depuis": "2026-10-31"
-          },
-          {
-            "quoi": "Retour RenoDevis du 29/10 : leçons v111 et contrat R29 documentés sur branche, sans fusion ni activation. Sources : memoire/JOURNAL-DECISIONS.md et zohshia/renodevis/TECHNO.md…",
-            "depuis": "2026-10-29"
-          },
-          {
-            "quoi": "Léo → stock ZOH : aperçu issu des fiches, système et handler réels raccordés ; sept comportements simulés, refus et contre-épreuves passent. Cartouche complet ajouté au harnais…",
-            "depuis": "2026-10-25"
-          },
-          {
-            "quoi": "Présentations claires : compétences raccordées aux cinq onglets ZOH et étoile sous ZOH SHIA, source a791dd655b6ea1c2243f9d99bd80beb06a3eebf9. Registre, adaptateur, neutralité…",
-            "depuis": "2026-10-25"
-          },
-          {
-            "quoi": "proposer_contact — douzième outil de Léo (RIVEN, vert confirmé par Paul, type requis) : cadré, construit et FUSIONNÉ le 23/10 (CADRAGE-RIVEN-SAISIE.md §8, #415 → 77b475a), aucune…",
-            "depuis": "2026-10-23"
-          },
-          {
-            "quoi": "Chaîne RB — audit du 22/10 (AUDIT-2026-10-22-chaine-RB.md §5) : #394 et RenoDevis #372 fusionnées (étape 1 ✅) ; A6a geste fait, preuve au battement du 24/10 06:30 UTC ; restent…",
-            "depuis": "2026-10-22"
-          }
-        ],
-        "maj": "2026-11-28"
-      },
-      "recits": [
-        "dernier_arret.quoi",
-        "prochaine_action",
-        "bloque_par[]",
-        "boucles_ouvertes[].quoi"
-      ],
-      "ciel": "racine",
-      "hors_seance": false,
-      "reprise": false,
-      "derive": {
-        "tete": null,
-        "tete_le": null,
-        "commits_depuis": 0,
-        "commit_inconnu": false
-      },
-      "mesure_le": "2026-11-29",
-      "controle": {
-        "type": "disque",
-        "statut": "lu",
-        "lecture_le": "2026-11-29T19:44:12.843Z",
-        "examines": [
-          "FINUBAR.md",
-          "derive_git"
-        ],
-        "non_examines": [
-          "pr",
-          "controles",
-          "permissions",
-          "dependances"
-        ]
-      },
-      "jours_depuis_maj": 1,
-      "jours_en_attente": 101,
-      "rang": 2
     }
   ],
   "macro": {
@@ -852,7 +854,7 @@ export default {
     "en_cours": 8,
     "en_attente_de_paul": 2,
     "au_repos": 0,
-    "derives": 9,
+    "derives": 10,
     "commits_inconnus": 0,
     "boucles_ouvertes": 47,
     "gestes_de_paul": [
@@ -943,6 +945,26 @@ export default {
       {
         "projet": "RénoDevis",
         "geste": "Verdict de Paul sur la DENSITÉ : liste du cockpit (PR #160) et blocs d'un modèle retenu. Les tests prouvent la conformité, pas la lisibilité."
+      },
+      {
+        "projet": "Ultima",
+        "geste": "Identifiants OAuth Google (Gmail + Agenda) — geste de Paul : créer le client OAuth et choisir le statut de l'écran de consentement ; sans eux, aucun raccord réel."
+      },
+      {
+        "projet": "Ultima",
+        "geste": "Fusion de la PR #492 (maquette) — accord de Paul."
+      },
+      {
+        "projet": "Ultima",
+        "geste": "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un."
+      },
+      {
+        "projet": "Ultima",
+        "geste": "9 skills à déposer au compte claude.ai — geste de Paul."
+      },
+      {
+        "projet": "Ultima",
+        "geste": "CARADRYEL C1 — geste de Paul : coller les 4 liens Docs (4 œuvres posées, 0 reliée au 23/11). A2 et A3 tranchés le 23/11 (A3 : envoi temporaire à l'API accordé ; C3/C4 restent à…"
       },
       {
         "projet": "artisan-builder",
@@ -1047,18 +1069,6 @@ export default {
       {
         "projet": "DATA RÉNO",
         "geste": "⚠️ Deux PC : seul C:\\Users\\User envoie ; le PC « pagge » a un .env incomplet et n'envoie jamais"
-      },
-      {
-        "projet": "Ultima",
-        "geste": "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un."
-      },
-      {
-        "projet": "Ultima",
-        "geste": "9 skills à déposer au compte claude.ai — geste de Paul."
-      },
-      {
-        "projet": "Ultima",
-        "geste": "CARADRYEL C1 — geste de Paul : coller les 4 liens Docs (4 œuvres posées, 0 reliée au 23/11). A2 et A3 tranchés le 23/11 (A3 : envoi temporaire à l'API accordé ; C3/C4 restent à…"
       }
     ]
   },
@@ -1151,6 +1161,13 @@ export default {
         "signal": 1
       },
       {
+        "id": "PaulGERARD161098/Ultima-",
+        "libelle": "Ultima",
+        "constellation": "en_cours",
+        "ciel": "racine",
+        "signal": 1
+      },
+      {
         "id": "PaulGERARD161098/artisan-builder",
         "libelle": "artisan-builder",
         "constellation": "en_cours",
@@ -1184,13 +1201,6 @@ export default {
         "constellation": "en_attente_de_paul",
         "ciel": "alpha",
         "signal": 1
-      },
-      {
-        "id": "PaulGERARD161098/Ultima-",
-        "libelle": "Ultima",
-        "constellation": "en_cours",
-        "ciel": "racine",
-        "signal": 0
       }
     ],
     "relations": []

@@ -4985,3 +4985,13 @@ Sur les décisions de 15 h 20 (forme C), la 2a est posée sur la branche de #399
 **Tranché :** A2 : *Lettres à Léo* ne s'adresse pas à Léo l'agent. Elle est relue comme les autres œuvres. A3 : accord d'envoi du texte d'une œuvre à l'API Claude le temps d'une relecture, sans stockage ni journalisation. C3 et C4 sont débloquées sur le principe ; elles restent à cadrer.
 
 **Même jour :** Ultima-#477 fusionnée (`7cf7f25`), sur accord de Paul et CI verte. Elle corrige les trois constats de la revue Codex de #475 et le dock de Léo qui masquait « Lier ». Relu en base : 4 œuvres posées par Paul, 0 reliée.
+
+## 2026-11-29 — Léo en ligne : cadrage et maquette validés
+
+**Source :** Paul, 29/11 : « une interface propre à Léo sur Ultima » ; « oui ok pour la chaîne d'agents, Léo en haut et elle appelle » ; « Gmail et Agenda d'abord, laisse Stripe » ; « ok pour le cadrage, RénoBoost, fais la maquette » ; « on fera la forme une prochaine fois, pour le moment ça me va ».
+
+**Tranché :** (1) Ultima reste le lieu ; l'interface de Léo y est une extension, pas un outil à côté (JL). (2) Chaîne : Léo en haut, un orchestrateur par projet pro sous elle, sans mémoire propre ; RénoBoost en premier. (3) Premiers comptes : Gmail et Agenda, lecture et brouillon ; l'envoi réel reste verrouillé (§11.7). (4) Stripe laissé de côté. (5) La forme graphique est reportée ; la maquette fait foi pour le fond.
+
+**Corrigé en séance :** data.gouv et Context7 restent *reportés* (ROADMAP-2026-11-28 §4) — ils avaient été présentés à tort comme des manques à combler. `design/` est dans `.vercelignore` : une maquette de ce dossier ne se déploie pas, elle se montre en captures.
+
+**Fait :** `design/preview-leo-console.{html,css,js}`, PR #492 en brouillon. **Reste :** raccord Gmail + Agenda sur le patron de `api/_lib/drive.js`, après les identifiants OAuth Google (geste de Paul).

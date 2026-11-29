@@ -1,3 +1,11 @@
+# 29 novembre 2026 (soir) — Léo en ligne : cadrage et maquette validés
+
+Paul, 29/11 : une interface propre à Léo dans Ultima, en ligne, branchée à ses comptes, avec un orchestrateur par projet pro sous Léo (RénoBoost d'abord). Cadrage 6 points validé, maquette validée (forme reportée). Livré : `design/preview-leo-console.{html,css,js}` sur `claude/leo-en-ligne-maquette`, PR #492 en brouillon ; rendu contrôlé bureau et mobile. `data.gouv` et `Context7` restent reportés (roadmap §4) ; le raccord Gmail + Agenda réutilisera le patron OAuth de `api/_lib/drive.js`.
+
+**Prochaine action :** raccord Gmail + Agenda en lecture seule, après les identifiants OAuth Google (geste de Paul).
+
+---
+
 # 28 novembre 2026 — Léo absorbe la veille d'outils, devient l'agent par défaut et lit le web
 
 Paul, 28/11 : passer au crible les outils vus en vidéo, tout absorber dans Léo, la rendre agent par défaut de tous les dépôts, et combler le manque « Léo ne lit pas le web » (« Léo est ma Jarvis »). Livré sur `claude/affectionate-ptolemy-d7qlu9` (PR #489) : 4 skills, charte portable scellée et rappel d'ouverture, 8 PR de propagation, recherche et lecture web avec sources, recettées par Paul sur l'aperçu.
@@ -72,17 +80,23 @@ Brique `zohshia/plateforme-paiement-artisan/` : contrat neutre, moteur détermin
   },
   "dernier_arret": {
     "le": "2026-11-29",
-    "commit": "17af5a5b",
-    "quoi": "29/11 : CI repartie (Billing) ; Ultima #489 + 8 PR Léo fusionnées (charte bac049939979 relue sur les 9 main) ; plugin Hostinger + connecteur ; pare-feu VPS 22/80/443, port 3000 fermé (constaté par Paul)."
+    "commit": "51bc197d",
+    "quoi": "29/11 (soir) : maquette « Léo en ligne » validée par Paul (écran de Léo, chaîne Léo → orchestrateur RénoBoost → spécialistes, comptes et niveaux de droit) ; premiers comptes : Gmail + Agenda en lecture et brouillon, Stripe laissé ; data.gouv et Context7 restent reportés (28/11). PR #492 en brouillon : design/ est hors déploiement Vercel (.vercelignore l.44), donc captures et non aperçu. La forme graphique est reprise plus tard (Paul)."
   },
-  "prochaine_action": "Constater l'en-tête @leo dans une séance neuve ; puis Sirene dans prospection (ROADMAP-2026-11-28 §3.1, indicateur : prospects qualifiés SIRET actif + NAF par zone, brouillons seuls) ; propager LECONS v135 dans les 9 dépôts.",
+  "prochaine_action": "Raccord Gmail + Agenda en LECTURE seule côté serveur, sur le modèle de api/_lib/drive.js (PKCE, jeton de rafraîchissement chiffré AES-256-GCM, clé hors base, scope minimal), puis brouillons ; envoi réel verrouillé. Gate : Paul crée les identifiants OAuth Google — et l'écran de consentement doit être hors mode « test » (jeton à 7 jours sinon : à vérifier à la source officielle). En parallèle sur la file : constater l'en-tête @leo dans une séance neuve ; Sirene dans prospection (ROADMAP-2026-11-28 §3.1) ; propager LECONS v135 dans les 9 dépôts.",
   "bloque_par": [
+    "Identifiants OAuth Google (Gmail + Agenda) — geste de Paul : créer le client OAuth et choisir le statut de l'écran de consentement ; sans eux, aucun raccord réel.",
+    "Fusion de la PR #492 (maquette) — accord de Paul.",
     "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un.",
     "9 skills à déposer au compte claude.ai — geste de Paul.",
     "CARADRYEL C1 — geste de Paul : coller les 4 liens Docs (4 œuvres posées, 0 reliée au 23/11). A2 et A3 tranchés le 23/11 (A3 : envoi temporaire à l'API accordé ; C3/C4 restent à cadrer après C2)."
   ],
   "en_attente_depuis": "2026-08-20",
   "boucles_ouvertes": [
+    {
+      "quoi": "LÉO EN LIGNE — maquette validée le 29/11 (PR #492, brouillon, design/preview-leo-console.*). Cadrage 6 points validé : interface propre à Léo dans Ultima, chaîne Léo → orchestrateurs de projet (RénoBoost d'abord), comptes par niveau de droit (lecture · brouillon vert ; envoi rouge). Restent : raccord Gmail + Agenda, cartouche d'orchestrateur RénoBoost, forme graphique (à reprendre). Hors périmètre : Stripe, envoi réel.",
+      "depuis": "2026-11-29"
+    },
     {
       "quoi": "CADRAGE DU CIEL SUR MOBILE — FERMÉE le 03/11 : #440 fusionnée (e60379a), recette iPhone validée par Paul. Cause : `min-height: 100vh` du plateau (css/ciel-noeud.css) sous Safari iOS ; garde : bloc « Safari iOS » de smoke-carte-celeste (unités substituées), 22 rouges avant, verts après. Reste ouvert (préexistant, hors boucle) : approcheSansTacheDePlusDe50ms de smoke-riven-nebuleuses instable au seuil dans le conteneur (4/12 passages à 50–53 ms, avant comme après).",
       "depuis": "2026-11-03"
