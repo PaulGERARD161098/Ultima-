@@ -174,6 +174,7 @@ attend un geste de Paul, et ce qui est écarté. Règle d'absorption : charte §
 | scrolltide, MotionSites, Google Flow, GSAP/Remotion/three.js/Lottie | Écarté | sites vitrines « so 2010 » (ZS) ; `frontend-design` suffit ; Remotion payant au-delà de 3 personnes |
 | Gemma local (Ollama, 12 Go), skill Rust, openui, DeepTutor, bama | Hors besoin | pas de GPU ni de Rust dans la pile ; identités ambiguës |
 | Vidéo de motivation « Did we make it? » | Sans objet | aucun outil |
+| Plugin `hostinger@claude-plugins-official` (Hostinger, MIT, v1.2.0, amont `569880c6`) — ajouté le 29/11 | **Installé au dépôt** sur demande de Paul (`enabledPlugins` + marketplace officiel dans `.claude/settings.json`) ; **accès au serveur = geste de Paul** | MCP distant `mcp.hostinger.com` (OAuth) : VPS (pare-feu, instantanés, métriques), DNS, domaines, sites, e-mail. Hôte refusé par le réseau de la séance du 29/11 ; OAuth impossible depuis une séance cloud → connecteur claude.ai (comme data.gouv). Achat de domaine, commande, DNS, pare-feu = effets réels : gates dépense et mandat. 7 skills de déploiement (WordPress, statique, Node.js) chargés à chaque séance |
 
 **Diffusion dans les dix dépôts** (constat du 28/11) : les skills du dossier
 `.claude/skills/` d'Ultima ne sont chargés que dans les séances ouvertes sur

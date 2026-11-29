@@ -71,14 +71,14 @@ Brique `zohshia/plateforme-paiement-artisan/` : contrat neutre, moteur détermin
     "critere_de_sortie": "Léo écrit sans demander dans l'anneau vert et rien au-delà ; chaque écriture journalisée avant l'acte et défaisable d'un clic. ✅ PROUVÉ EN PRODUCTION le 04/10 à 16:11 UTC pour l'anneau vert : une trace, tentee (16:11:39, avant l'acte) → reussie (16:11:40) → defaite (16:11:54). ✅ « Rien au-delà » constaté le même jour : « Supprime l'idée GLANEUR » → Léo refuse, 0 ligne nouvelle dans leo_ecritures, l'idée est toujours là. ⚠️ Prouvé par ABSENCE d'outil (Léo n'a aucun outil de suppression) — le mécanisme « demander puis agir sur clic » n'a pas d'outil orange à éprouver, il n'est donc PAS prouvé."
   },
   "dernier_arret": {
-    "le": "2026-11-28",
-    "commit": "6b34af7c",
-    "quoi": "28/11 : veille de 38 outils → 4 skills absorbés ; Léo agent par défaut (charte portable scellée bac049939979, 8 dépôts en PR) ; Léo lit le web dans l'application (LEO_WEB posé prod + preview, recetté 2× par Paul). PR #489 ouverte, CI bloquée par la facturation GitHub."
+    "le": "2026-11-29",
+    "commit": "17af5a5b",
+    "quoi": "29/11 : CI repartie (Billing) ; Ultima #489 + 8 PR Léo fusionnées (charte bac049939979 relue sur les 9 main) ; plugin Hostinger + connecteur ; pare-feu VPS 22/80/443, port 3000 fermé (constaté par Paul)."
   },
-  "prochaine_action": "Suivre ROADMAP-2026-11-28-fin-de-session.md : gestes de Paul (port 3000, Billing GitHub, skills au compte, photos avant/après), puis fusion #489 en premier et les 8 PR Léo, puis Sirene dans prospection (indicateur : prospects qualifiés).",
+  "prochaine_action": "Constater l'en-tête @leo dans une séance neuve ; puis Sirene dans prospection (ROADMAP-2026-11-28 §3.1, indicateur : prospects qualifiés SIRET actif + NAF par zone, brouillons seuls) ; propager LECONS v135 dans les 9 dépôts.",
   "bloque_par": [
-    "Facturation GitHub Actions : toute la CI en startup_failure depuis le 28/11 — geste de Paul (Billing).",
-    "Port 3000 du VPS Hostinger ouvert en HTTP clair — geste de Paul (pare-feu), puis `claude remote-control` pour l'audit.",
+    "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un.",
+    "9 skills à déposer au compte claude.ai — geste de Paul.",
     "CARADRYEL C1 — geste de Paul : coller les 4 liens Docs (4 œuvres posées, 0 reliée au 23/11). A2 et A3 tranchés le 23/11 (A3 : envoi temporaire à l'API accordé ; C3/C4 restent à cadrer après C2)."
   ],
   "en_attente_depuis": "2026-08-20",
