@@ -4,7 +4,7 @@
 // l'IMPORTER pour que Vercel l'embarque dans le paquet de la fonction, et
 // que `api/_lib/` est le seul motif d'import éprouvé en production ici.
 export default {
-  "le": "2026-11-22",
+  "le": "2026-11-29",
   "projets": [
     {
       "ok": true,
@@ -57,7 +57,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -70,8 +70,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 53,
-      "jours_en_attente": 130,
+      "jours_depuis_maj": 60,
+      "jours_en_attente": 137,
       "rang": 0
     },
     {
@@ -131,7 +131,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -144,8 +144,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 47,
-      "jours_en_attente": 110,
+      "jours_depuis_maj": 54,
+      "jours_en_attente": 117,
       "rang": 0
     },
     {
@@ -243,7 +243,7 @@ export default {
       "mesure_le": "2026-11-03",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -256,8 +256,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 31,
-      "jours_en_attente": 110,
+      "jours_depuis_maj": 38,
+      "jours_en_attente": 117,
       "rang": 0
     },
     {
@@ -349,7 +349,7 @@ export default {
       "mesure_le": "2026-11-12",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -362,8 +362,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 10,
-      "jours_en_attente": 97,
+      "jours_depuis_maj": 17,
+      "jours_en_attente": 104,
       "rang": 0
     },
     {
@@ -455,7 +455,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -468,8 +468,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 44,
-      "jours_en_attente": 93,
+      "jours_depuis_maj": 51,
+      "jours_en_attente": 100,
       "rang": 0
     },
     {
@@ -527,7 +527,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -540,8 +540,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 40,
-      "jours_en_attente": 93,
+      "jours_depuis_maj": 47,
+      "jours_en_attente": 100,
       "rang": 0
     },
     {
@@ -603,7 +603,7 @@ export default {
       "mesure_le": "2026-11-03",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -616,8 +616,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 31,
-      "jours_en_attente": 75,
+      "jours_depuis_maj": 38,
+      "jours_en_attente": 82,
       "rang": 0
     },
     {
@@ -662,7 +662,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -675,8 +675,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 53,
-      "jours_en_attente": 73,
+      "jours_depuis_maj": 60,
+      "jours_en_attente": 80,
       "rang": 0
     },
     {
@@ -720,7 +720,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-22T21:38:01.982Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -733,8 +733,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 53,
-      "jours_en_attente": 60,
+      "jours_depuis_maj": 60,
+      "jours_en_attente": 67,
       "rang": 0
     },
     {
@@ -745,27 +745,22 @@ export default {
         "projet": "Ultima",
         "depot": "PaulGERARD161098/Ultima-",
         "cap": "Ultima est l'unique interface de travail de Paul (Directive JL) : elle absorbe toute sa data, la dispatche, la navigue — avec Léo pour seule interlocutrice. Rien d'autre ne sera créé : tout nouveau besoin est une extension d'Ultima.",
-        "rattache_a": "CADRAGE-2026-10-31-couts-github-vercel.md (budget Vercel/GitHub : leviers L1–L5, bilan du 25/11) · PLAN-2026-09-30-chaine-A-Z.md (la route de la chaîne Rénoboost et son état vivant) · CADRAGE-RIVEN-NEBULEUSES.md · CADRAGE-2026-09-25-carte-celeste.md · specs/README.md · specs/ARBITRAGES.md · specs/INDEX.md (généré) · AUDIT-2026-09-14.md · REPRISE-2026-09-06-leo-partout-mail-matin.md · REPRISE-2026-",
+        "rattache_a": "ROADMAP-2026-11-28-fin-de-session.md (planning de reprise) · CADRAGE-2026-10-31-couts-github-vercel.md (budget Vercel/GitHub : leviers L1–L5, bilan du 25/11) · PLAN-2026-09-30-chaine-A-Z.md (la route de la chaîne Rénoboost et son état vivant) · CADRAGE-RIVEN-NEBULEUSES.md · CADRAGE-2026-09-25-carte-celeste.md · specs/README.md · specs/ARBITRAGES.md · specs/INDEX.md (généré) · AUDIT-2026-09-14.md ·",
         "etat": "en_cours",
         "jalon": {
           "nom": "En pause — Léo et Fin, conservation des acquis",
           "critere_de_sortie": "Léo écrit sans demander dans l'anneau vert et rien au-delà ; chaque écriture journalisée avant l'acte et défaisable d'un clic. ✅ PROUVÉ EN PRODUCTION le 04/10 à 16:11 UTC pour l'anneau vert : une trace, tentee (16:11:39, avant l'acte) → reussie (16:11:40) → defaite (16:11:54). ✅ « Rien au-delà » constaté le même jour : « Supprime l'idée GLANEUR » → Léo refuse, 0 ligne nouvelle dans leo_ecritures, "
         },
         "dernier_arret": {
-          "le": "2026-11-22",
-          "quoi": "22/11 (séance CARADRYEL) : nouveau cap d'OMEGA à côté d'IMLADRIK, le scriptorium des écrits de Paul (Lettres à Léo, Vies volées, Catabasis, Anabasis ; Google Docs reste…",
-          "commit": "14f0e332e343c3f920bd9e830449fe986da0b937"
+          "le": "2026-11-29",
+          "quoi": "29/11 : CI repartie (Billing) ; Ultima #489 + 8 PR Léo fusionnées (charte bac049939979 relue sur les 9 main) ; plugin Hostinger + connecteur ; pare-feu VPS 22/80/443, port 3000…",
+          "commit": "17af5a5b"
         },
-        "prochaine_action": "Paul applique la migration supabase/migrations/20261122220000_caradryel_oeuvres.sql (SQL Editor) et lance le script de vérification en pied de fichier (5 lignes à true) ; puis…",
+        "prochaine_action": "Constater l'en-tête @leo dans une séance neuve ; puis Sirene dans prospection (ROADMAP-2026-11-28 §3.1, indicateur : prospects qualifiés SIRET actif + NAF par zone, brouillons…",
         "bloque_par": [
-          "CARADRYEL C1 — migration caradryel_oeuvres à appliquer par Paul (gate rouge) ; A2 (« Lettres à Léo » adressées à Léo l'agent ?) et A3 (accord d'envoi d'un texte à l'API le temps…",
-          "proposer_contact en production (fusionné 77b475a, 23/10) : la preuve réelle est un geste de Paul — dicter un contact à Léo sur RIVEN, puis « rappelle-le lundi » ; la lecture en…",
-          "Paramétrage ChatGPT et Gemini PÉRIMÉ depuis le 10/10 (Directive ZS) : Paul recolle les blocs §7–9 d'EXPORT-METHODE-CHATGPT.md et §2–4 d'EXPORT-METHODE-GEMINI.md (empreinte…",
-          "B4 (Réno lit Artidispo) : code vert (9/9), preuve impossible depuis la séance — Paul demande « Où en est Artidispo ? » à Réno (dashboard) ; la trace Artidispo est dans un projet…",
-          "B1 ⑤ — choix d'accès : le mail du matin lit-il le journal de Léo ? reco : fonction SQL dédiée + secret (migration) · `updated_at` sur journal/scenarios (migration)",
-          "LV6 ne démarre que quand tout est propre (Paul, 28/09) : cadrage déposé, exécution gelée",
-          "La précision sur « mon dpe.fr » (VITRUVE)",
-          "Région Vercel `cdg1` pour les fonctions — MESURÉ le 28/09 : production en `iad1` (Washington), base Ultima en `eu-west-3` (Paris) ; gate déploiement, CADRAGE-RIVEN-IMPORT.md §7 bis"
+          "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un.",
+          "9 skills à déposer au compte claude.ai — geste de Paul.",
+          "CARADRYEL C1 — geste de Paul : coller les 4 liens Docs (4 œuvres posées, 0 reliée au 23/11). A2 et A3 tranchés le 23/11 (A3 : envoi temporaire à l'API accordé ; C3/C4 restent à…"
         ],
         "en_attente_depuis": "2026-08-20",
         "boucles_ouvertes": [
@@ -810,7 +805,7 @@ export default {
             "depuis": "2026-10-22"
           }
         ],
-        "maj": "2026-11-22"
+        "maj": "2026-11-28"
       },
       "recits": [
         "dernier_arret.quoi",
@@ -827,11 +822,11 @@ export default {
         "commits_depuis": 0,
         "commit_inconnu": false
       },
-      "mesure_le": "2026-11-22",
+      "mesure_le": "2026-11-29",
       "controle": {
         "type": "disque",
         "statut": "lu",
-        "lecture_le": "2026-11-22T21:38:01.981Z",
+        "lecture_le": "2026-11-29T19:44:12.843Z",
         "examines": [
           "FINUBAR.md",
           "derive_git"
@@ -843,8 +838,8 @@ export default {
           "dependances"
         ]
       },
-      "jours_depuis_maj": 0,
-      "jours_en_attente": 94,
+      "jours_depuis_maj": 1,
+      "jours_en_attente": 101,
       "rang": 2
     }
   ],
@@ -1055,35 +1050,15 @@ export default {
       },
       {
         "projet": "Ultima",
-        "geste": "CARADRYEL C1 — migration caradryel_oeuvres à appliquer par Paul (gate rouge) ; A2 (« Lettres à Léo » adressées à Léo l'agent ?) et A3 (accord d'envoi d'un texte à l'API le temps…"
+        "geste": "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un."
       },
       {
         "projet": "Ultima",
-        "geste": "proposer_contact en production (fusionné 77b475a, 23/10) : la preuve réelle est un geste de Paul — dicter un contact à Léo sur RIVEN, puis « rappelle-le lundi » ; la lecture en…"
+        "geste": "9 skills à déposer au compte claude.ai — geste de Paul."
       },
       {
         "projet": "Ultima",
-        "geste": "Paramétrage ChatGPT et Gemini PÉRIMÉ depuis le 10/10 (Directive ZS) : Paul recolle les blocs §7–9 d'EXPORT-METHODE-CHATGPT.md et §2–4 d'EXPORT-METHODE-GEMINI.md (empreinte…"
-      },
-      {
-        "projet": "Ultima",
-        "geste": "B4 (Réno lit Artidispo) : code vert (9/9), preuve impossible depuis la séance — Paul demande « Où en est Artidispo ? » à Réno (dashboard) ; la trace Artidispo est dans un projet…"
-      },
-      {
-        "projet": "Ultima",
-        "geste": "B1 ⑤ — choix d'accès : le mail du matin lit-il le journal de Léo ? reco : fonction SQL dédiée + secret (migration) · `updated_at` sur journal/scenarios (migration)"
-      },
-      {
-        "projet": "Ultima",
-        "geste": "LV6 ne démarre que quand tout est propre (Paul, 28/09) : cadrage déposé, exécution gelée"
-      },
-      {
-        "projet": "Ultima",
-        "geste": "La précision sur « mon dpe.fr » (VITRUVE)"
-      },
-      {
-        "projet": "Ultima",
-        "geste": "Région Vercel `cdg1` pour les fonctions — MESURÉ le 28/09 : production en `iad1` (Washington), base Ultima en `eu-west-3` (Paris) ; gate déploiement, CADRAGE-RIVEN-IMPORT.md §7 bis"
+        "geste": "CARADRYEL C1 — geste de Paul : coller les 4 liens Docs (4 œuvres posées, 0 reliée au 23/11). A2 et A3 tranchés le 23/11 (A3 : envoi temporaire à l'API accordé ; C3/C4 restent à…"
       }
     ]
   },
