@@ -6,7 +6,12 @@ import { readFileSync, writeFileSync, mkdtempSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { SOURCE, empreinte, sceller, estScelle, fusionnerReglages } from '../outils/leo-portable.mjs';
+
+// Le harnais (tests/lancer.sh) tourne depuis tests/ : tous les chemins partent de la racine du dépôt.
+const RACINE = fileURLToPath(new URL('..', import.meta.url));
+const OUTIL = join(RACINE, 'outils/leo-portable.mjs');
 
 let n = 0;
 const ok = (c, m) => { assert.ok(c, m); n++; };
@@ -19,7 +24,7 @@ ok(/^name: leo$/m.test(source), 'name: leo attendu');
 
 // mêmes skills préchargés que la charte complète d'Ultima
 const liste = (t) => [.../^skills:\n((?:  - .+\n)+)/m.exec(t)[1].matchAll(/  - (.+)/g)].map((m) => m[1]);
-ok(JSON.stringify(liste(source)) === JSON.stringify(liste(readFileSync('.claude/agents/leo.md', 'utf8'))), 'skills préchargés ≠ charte d\'Ultima');
+ok(JSON.stringify(liste(source)) === JSON.stringify(liste(readFileSync(join(RACINE, '.claude/agents/leo.md'), 'utf8'))), 'skills préchargés ≠ charte d\'Ultima');
 
 // fusion des réglages : agent ajouté, le reste conservé, valeur d'avant écrasée
 const existant = { type: 'command', command: 'node finubar.mjs' };
@@ -39,14 +44,14 @@ assert.throws(() => fusionnerReglages('[]')); n++;
 const depot = mkdtempSync(join(tmpdir(), 'leo-portable-'));
 mkdirSync(join(depot, '.claude'));
 writeFileSync(join(depot, '.claude/settings.json'), avant);
-execFileSync('node', ['outils/leo-portable.mjs', '--propager', depot]);
-execFileSync('node', ['outils/leo-portable.mjs', '--verifier', depot]); n++;
+execFileSync('node', [OUTIL, '--propager', depot]);
+execFileSync('node', [OUTIL, '--verifier', depot]); n++;
 const sortie = execFileSync('node', [join(depot, '.claude/leo-rappel.mjs')], { env: { ...process.env, CLAUDE_PROJECT_DIR: depot } }).toString();
 ok(sortie.includes(`sha256:${empreinte(source)}`) && sortie.includes('agent par défaut'), 'rappel : sceau et agent annoncés');
 writeFileSync(join(depot, '.claude/agents/leo.md'), source.replace('Tu es **Léo**', 'Tu es **Léa**'));
 const altere = execFileSync('node', [join(depot, '.claude/leo-rappel.mjs')], { env: { ...process.env, CLAUDE_PROJECT_DIR: depot } }).toString();
 ok(altere.includes('ALTÉRÉE'), 'rappel : altération signalée');
 writeFileSync(join(depot, '.claude/agents/leo.md'), source + ' ');
-assert.throws(() => execFileSync('node', ['outils/leo-portable.mjs', '--verifier', depot], { stdio: 'pipe' })); n++;
+assert.throws(() => execFileSync('node', [OUTIL, '--verifier', depot], { stdio: 'pipe' })); n++;
 ok(empreinte(source).length === 12, 'empreinte de 12 caractères');
 console.log(`unit-leo-portable : ${n} vérifications vertes`);
