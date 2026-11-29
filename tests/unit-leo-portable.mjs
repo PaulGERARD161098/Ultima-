@@ -4,13 +4,14 @@
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdtempSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { SOURCE, empreinte, sceller, estScelle, fusionnerReglages } from '../outils/leo-portable.mjs';
 
-// Le harnais (tests/lancer.sh) tourne depuis tests/ : tous les chemins partent de la racine du dépôt.
-const RACINE = fileURLToPath(new URL('..', import.meta.url));
+// racine du dépôt : tests/lancer.sh lance les suites depuis tests/, jamais de chemin relatif au cwd
+const RACINE = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUTIL = join(RACINE, 'outils/leo-portable.mjs');
 
 let n = 0;
