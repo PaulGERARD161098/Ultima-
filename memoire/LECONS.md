@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v136 2026-11-29 sha256:5d21b2e75bcb -->
+<!-- lecons:empreinte v137 2026-11-29 sha256:cd2e8093fc86 -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -718,6 +718,15 @@ lancé un chantier catalogue pour une panne déjà réparée.
 ⛔ **Avant de donner à Paul une répartition de causes, relire au moins un cas de chaque catégorie jusqu'à sa cause**
 (le code qui a produit le message), et dater chaque catégorie : une cause éteinte depuis deux jours n'explique pas
 « encore des soucis ce matin ».
+
+**UNE ÉCHÉANCE CONNUE QUI BLOQUE LA PRODUCTION SE POSE EN ALERTE DATÉE, PAS EN NOTE**
+*(2026-11-29, RenoDevis, qualification RGE SOLA).* « Renouveler le RGE QualiPAC SOLA avant le 29/11 » figurait dans
+trois notes de reprise et deux `needs_action` de séances. Personne ne l'a traité : à minuit le 30/11,
+`erreurValiditeDocumentsSola` a bloqué TOUS les envois de devis SOLA en production, et la CI a rougi sur `main` comme
+sur la PR en cours, à cause d'une recette qui lit la date du jour. Une note se relit ; une échéance, elle, tombe à heure fixe.
+⛔ **Une date qui coupe un parcours réel (attestation, certificat, domaine, carte) se pose en alerte AVANT l'échéance
+(J-7 au plus tard) sur le canal que Paul lit (mail de la sentinelle), avec le geste exact à faire** — jamais seulement
+dans un prompt de reprise. Et une recette qui dépend de la date du jour reçoit une horloge fixe.
 
 ## 2. Les garde-fous, et leur silence
 
