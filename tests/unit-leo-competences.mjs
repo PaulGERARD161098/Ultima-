@@ -120,7 +120,7 @@ ok(
 // Les phrases de Paul passent par le même historique que la route de conversation.
 const selectionRb = (...textes) => selectionnerCompetences('renoboost-ia',
   textes.map(content => ({ role: 'user', content }))).noms;
-for (const ouverture of ['On démarre', 'On démarre, j’ai 30 minutes', "On démarre j'ai dix minutes"]) {
+for (const ouverture of ['On démarre', 'On démarre, j’ai 30 minutes', 'On démarre. J’ai 30 minutes.', "On démarre j'ai dix minutes"]) {
   const selection = selectionRb('Qui fournit les goulottes ?', ouverture);
   ok(selection.includes('rythme-direction'), 'ouvrir la journée depuis RénoBoost');
   ok(!selection.includes('achats-chantier'), 'nouvelle journée sans intention achats résiduelle');
@@ -129,6 +129,13 @@ ok(!selectionRb('On démarre le chantier demain').includes('rythme-direction'), 
 const versRdv = selectionRb('Qui fournit les goulottes ?', 'Changeons de sujet, prépare mon RDV de demain');
 ok(versRdv.includes('preparation-reunion') && !versRdv.includes('achats-chantier'), 'rupture de sujet explicite');
 ok(selectionRb('Qui fournit les goulottes ?', 'Reprends le deuxième').includes('achats-chantier'), 'reprise du sujet précédent');
+
+const apresAchats = texte => selectionRb('Qui fournit les goulottes ?', texte);
+const questionRdv = apresAchats('Changeons de sujet, quel est mon prochain RDV ?');
+ok(questionRdv.includes('preparation-reunion') && !questionRdv.includes('achats-chantier'), 'question après un ordre de rupture');
+for (const ambigu of ['Changeons de sujet ?', 'Changeons de sujet, si nécessaire ?']) {
+  ok(apresAchats(ambigu).includes('achats-chantier'), 'conserver le contexte en cas de rupture ambiguë');
+}
 
 const demandeComposee = 'Compare la facture aux achats de fournitures et prépare le mail au poseur';
 const compose = selectionnerCompetences('sola-air-paris', demandeComposee);
