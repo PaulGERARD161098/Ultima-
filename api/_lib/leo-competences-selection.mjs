@@ -50,7 +50,7 @@ function normaliser(texte) {
 // Reconnaître une ouverture de séance, y compris dictée avec une contrainte de temps.
 // « On démarre le chantier » reste une demande portant sur le chantier.
 function ouvreJournee(texte) {
-  return /^(?:ok[, ]+)?on demarre(?: la journee)?(?:[.!?…]*$|[,;:!…]|\s+j['’]ai\b)/.test(normaliser(texte).trim());
+  return /^(?:ok[, ]+)?on demarre(?: la journee)?(?:[.!?…]*$|[.,;:!…]|\s+j['’]ai\b)/.test(normaliser(texte).trim());
 }
 
 export function extraireTexteDemande(messages) {
@@ -64,7 +64,11 @@ export function extraireTexteDemande(messages) {
       : '';
     if (!texte.trim()) continue;
     recents.push(texte);
-    if (ouvreJournee(texte) || nouvelleTacheExplicite(texte)) break;
+    // Dans une dictée, la virgule peut séparer un ordre complet de la
+    // nouvelle question. Ne pas interpréter « Changeons de sujet ? »
+    // ni une condition (« changeons de sujet, si… ») comme cet ordre.
+    const ordreAvantQuestion = /^(?:ok[, ]+)?(?:changeons|on change|je change) de sujet\s*[,:]\s*(?:quel(?:le)?s?|qui|que|qu['’]|quoi|comment|pourquoi|ou|quand|combien|est-ce)\b/.test(normaliser(texte).trim());
+    if (ouvreJournee(texte) || nouvelleTacheExplicite(texte) || ordreAvantQuestion) break;
   }
   return recents.join(' ');
 }
