@@ -117,6 +117,27 @@ ok(
   'extraireTexteDemande doit ne lire que les 2 derniers messages user'
 );
 
+// Les phrases de Paul passent par le même historique que la route de conversation.
+const selectionRb = (...textes) => selectionnerCompetences('renoboost-ia',
+  textes.map(content => ({ role: 'user', content }))).noms;
+for (const ouverture of ['On démarre', 'On démarre, j’ai 30 minutes', "On démarre j'ai dix minutes"]) {
+  const selection = selectionRb('Qui fournit les goulottes ?', ouverture);
+  ok(selection.includes('rythme-direction'), 'ouvrir la journée depuis RénoBoost');
+  ok(!selection.includes('achats-chantier'), 'nouvelle journée sans intention achats résiduelle');
+}
+ok(!selectionRb('On démarre le chantier demain').includes('rythme-direction'), 'démarrer un chantier a un autre sens');
+const versRdv = selectionRb('Qui fournit les goulottes ?', 'Changeons de sujet, prépare mon RDV de demain');
+ok(versRdv.includes('preparation-reunion') && !versRdv.includes('achats-chantier'), 'rupture de sujet explicite');
+ok(selectionRb('Qui fournit les goulottes ?', 'Reprends le deuxième').includes('achats-chantier'), 'reprise du sujet précédent');
+
+const demandeComposee = 'Compare la facture aux achats de fournitures et prépare le mail au poseur';
+const compose = selectionnerCompetences('sola-air-paris', demandeComposee);
+ok(['achats-chantier', 'suivi-sous-traitants', 'email-naturel'].every(nom => compose.noms.includes(nom)), 'trois intentions explicites conservées');
+ok(compose.texte.includes("Jamais d'IBAN") && compose.texte.includes('Les gestes sortants gardent leurs gates'), 'règles communes préservées');
+ok(compose.texte.length <= MAX_CARACTERES_SELECTION, 'budget composé respecté');
+const pieces = selectionnerCompetences('sola-air-paris', demandeComposee + ' et classe les documents');
+ok(pieces.texte.includes(COMPETENCES_PAR_NOM.administratif), 'procédures intégrales pour les documents');
+
 // 6. Le générateur refuse une source cassée (chaque garde éprouvée du côté où elle cède).
 const base = lire('.claude/skills/administratif/SKILL.md');
 const refuse = (src, motif) => {
