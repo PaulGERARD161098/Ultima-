@@ -106,7 +106,7 @@ function commandePriorite(texte){
   for(let phrase of phrases){
     phrase=phrase.trim().replace(/^(?:ok|bon|maintenant)[, :]+/,'');
     if(phrase.includes('?'))continue;
-    const nouvelle=/^(?:(?:on|je) change de sujet\b|(?:avancons|passons)\s+(?:sur|a)\s+un autre sujet\b|nouvelle tache\b|on (?:commence|demarre) une nouvelle tache\b)/.exec(phrase);
+    const nouvelle=/^(?:(?:(?:on|je) change|changeons) de sujet\b|(?:avancons|passons)\s+(?:sur|a)\s+un autre sujet\b|nouvelle tache\b|on (?:commence|demarre) une nouvelle tache\b)/.exec(phrase);
     const priorite=/^(?:(?:on|je) change de priorite\b|nouvelle priorite\b|urgence\b)/.exec(phrase);
     const pause=/^mets? (?:ca|ceci|cela|cette tache) en pause\b/.exec(phrase);
     const instruction=nouvelle||priorite||pause;
