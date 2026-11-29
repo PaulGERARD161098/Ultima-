@@ -7,7 +7,6 @@ import { tmpdir } from 'node:os';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
 import { SOURCE, empreinte, sceller, estScelle, fusionnerReglages } from '../outils/leo-portable.mjs';
 
 // racine du dépôt : tests/lancer.sh lance les suites depuis tests/, jamais de chemin relatif au cwd
