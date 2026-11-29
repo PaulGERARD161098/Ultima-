@@ -1,6 +1,7 @@
 // Chargement sélectif des compétences métier de Léo par quadrant et intention.
 // Garde la taille injectée dans le prompt serveur sous MAX_CARACTERES_SELECTION (9 000 car.)
 // tout en activant automatiquement les binômes cohérents (packs de 2).
+import { nouvelleTacheExplicite } from '../../js/leo-interaction.mjs';
 import { COMPETENCES_PAR_NOM } from './leo-competences.mjs';
 
 export const MAX_CARACTERES_SELECTION = 10000;
@@ -46,20 +47,24 @@ function normaliser(texte) {
   return texte.toLocaleLowerCase('fr').normalize('NFD').replace(/\p{M}/gu, '');
 }
 
+// Reconnaître une ouverture de séance, y compris dictée avec une contrainte de temps.
+// « On démarre le chantier » reste une demande portant sur le chantier.
+function ouvreJournee(texte) {
+  return /^(?:ok[, ]+)?on demarre(?: la journee)?(?:[.!?…]*$|[,;:!…]|\s+j['’]ai\b)/.test(normaliser(texte).trim());
+}
+
 export function extraireTexteDemande(messages) {
   if (!Array.isArray(messages)) return '';
   const recents = [];
   for (let i = messages.length - 1; i >= 0 && recents.length < 2; i--) {
     const m = messages[i];
     if (m?.role !== 'user') continue;
-    if (typeof m.content === 'string') {
-      recents.push(m.content);
-    } else if (Array.isArray(m.content)) {
-      const morceaux = m.content
-        .filter((b) => b && b.type === 'text' && typeof b.text === 'string')
-        .map((b) => b.text);
-      if (morceaux.length > 0) recents.push(morceaux.join(' '));
-    }
+    const texte = typeof m.content === 'string' ? m.content : Array.isArray(m.content)
+      ? m.content.filter(b => b?.type === 'text' && typeof b.text === 'string').map(b => b.text).join(' ')
+      : '';
+    if (!texte.trim()) continue;
+    recents.push(texte);
+    if (ouvreJournee(texte) || nouvelleTacheExplicite(texte)) break;
   }
   return recents.join(' ');
 }
@@ -78,6 +83,9 @@ export function selectionnerCompetences(quadrant, demande = '') {
   // 2. Compétences déclenchées par l'intention de Paul (+ leur binôme cohérent).
   const normalise = normaliser(texteDemande);
   const declenchees = [];
+  if (ouvreJournee(texteDemande)) {
+    ajouter('rythme-direction');
+  }
   if (normalise) {
     for (const [nom, regex] of DECLENCHEURS) {
       if (regex.test(normalise)) {
@@ -96,12 +104,26 @@ export function selectionnerCompetences(quadrant, demande = '') {
     ajouter(nom);
   }
 
+  // Garder les procédures administratives complètes par défaut. En cas de
+  // demande métier composée dépassant le budget, conserver au moins toutes
+  // leurs règles communes. Un dossier de pièces, un classement ou un CR garde
+  // les procédures détaillées même sous contrainte.
+  const blocs = { ...COMPETENCES_PAR_NOM };
+  const demandesPrioritaires = [SOCLE, ...declenchees].slice(0, MAX_COMPETENCES_ACTIVES);
+  const tailleDemandee = demandesPrioritaires.map(nom => blocs[nom]).join('\n\n').length;
+  const demandeAdministrative = /\b(administratif|pieces?|documents?|fichiers?|classer|classement|ranger|rangement|nommage|renommer|dossier|justificatifs?)\b/.test(normalise)
+    || declenchees.includes('compte-rendu-express');
+  if (tailleDemandee > MAX_CARACTERES_SELECTION && !demandeAdministrative) {
+    const debutProcedures = blocs[SOCLE].indexOf('\n## A. ');
+    if (debutProcedures > 0) blocs[SOCLE] = blocs[SOCLE].slice(0, debutProcedures).trimEnd();
+  }
+
   // 4. Assemblage strictement borné en nombre et en caractères.
   const retenues = [];
   let taille = 0;
   for (const nom of ordre) {
     if (retenues.length >= MAX_COMPETENCES_ACTIVES) break;
-    const bloc = COMPETENCES_PAR_NOM[nom];
+    const bloc = blocs[nom];
     const ajout = (retenues.length > 0 ? 2 : 0) + bloc.length;
     if (taille + ajout > MAX_CARACTERES_SELECTION) continue;
     retenues.push(nom);
@@ -110,6 +132,6 @@ export function selectionnerCompetences(quadrant, demande = '') {
 
   return {
     noms: retenues,
-    texte: retenues.map((nom) => COMPETENCES_PAR_NOM[nom]).join('\n\n'),
+    texte: retenues.map((nom) => blocs[nom]).join('\n\n'),
   };
 }
