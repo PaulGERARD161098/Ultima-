@@ -1,0 +1,55 @@
+/* Maquette « Léo en ligne » — ce qui est NEUF. Le reste vient de finubar.css et leo.css.
+   Mêmes variables que le produit (parchemin, encre, cire, filet) : aucune couleur nouvelle. */
+.apercu-console .apercu-volet { margin: 2rem 0; }
+.apercu-console .apercu-volet-titre { font-size: 1.25rem; margin: 0 0 .75rem; color: var(--bleu); }
+.apercu-console .apercu-num { color: var(--cire); margin-right: .35rem; }
+
+.console-grille { display: grid; gap: 1rem; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+.console-dialogue { width: auto; height: auto; max-height: none; animation: none; border: 1px solid var(--filet); background: var(--ile); padding: 1rem; border-radius: 6px; }
+.console-dialogue .leo-dialogue { display: flex; flex-direction: column; gap: .5rem; max-height: none; overflow: visible; }
+.console-fenetre { margin: 0 0 .75rem; font-size: .85rem; color: var(--encre-pale); }
+.console-h { font-size: .95rem; margin: .75rem 0 .25rem; color: var(--bleu); }
+.console-h:first-child { margin-top: 0; }
+.console-liste { margin: 0; padding-left: 1.1rem; }
+.console-liste li { margin: .2rem 0; }
+.console-signal { margin-left: .4rem; padding: 0 .4rem; border: 1px solid var(--cire); color: var(--cire); border-radius: 3px; font-size: .78rem; white-space: nowrap; }
+.console-injection { margin: .9rem 0 0; padding: .6rem .75rem; border-left: 4px solid var(--cire); background: var(--mer); font-size: .9rem; }
+.console-action { border: 1px solid var(--bleu); }
+.console-saisie { margin-top: .9rem; padding: .6rem .75rem; border: 1px dashed var(--filet); color: var(--encre-pale); border-radius: 4px; }
+
+.console-cote { border: 1px solid var(--filet); background: var(--ile); padding: 1rem; border-radius: 6px; }
+.console-etats { list-style: none; margin: 0 0 .75rem; padding: 0; }
+.console-etats li { display: flex; align-items: center; gap: .5rem; margin: .35rem 0; }
+.pastille { width: .8rem; height: .8rem; border-radius: 50%; background: var(--encre-pale); flex: none; }
+.console-etats li[data-etat="ok"] .pastille { background: #3f7a4a; }
+.console-etats li[data-etat="muet"] .pastille { background: var(--cire); }
+.etat-mot { margin-left: auto; font-size: .85rem; color: var(--encre-pale); }
+.console-etats li[data-etat="muet"] .etat-mot { color: var(--cire); font-weight: 600; }
+.console-bouton { font: inherit; padding: .4rem .7rem; border: 1px solid var(--bleu); background: transparent; color: var(--bleu); border-radius: 4px; cursor: pointer; }
+.console-bouton:focus-visible { outline: 3px solid var(--accent-focus); outline-offset: 2px; }
+.console-note { font-size: .85rem; color: var(--encre-pale); margin: .6rem 0 0; }
+
+.chaine { display: flex; flex-direction: column; align-items: center; gap: 0; }
+.chaine-noeud { border: 1px solid var(--filet); background: var(--ile); padding: .6rem .9rem; border-radius: 6px; text-align: center; display: flex; flex-direction: column; gap: .15rem; min-width: 9rem; }
+.chaine-noeud span { font-size: .82rem; color: var(--encre-pale); }
+.chaine-leo { border: 2px solid var(--cire); max-width: 26rem; }
+.chaine-orch { border-color: var(--bleu); max-width: 18rem; }
+.chaine-vide { border-style: dashed; opacity: .8; }
+.chaine-lien { width: 2px; height: 1.1rem; background: var(--filet); }
+.chaine-rangee { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
+.chaine-spec .chaine-noeud { min-width: 6rem; padding: .4rem .7rem; font-size: .9rem; }
+
+.comptes { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.comptes th, .comptes td { border: 1px solid var(--filet); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+.comptes thead th { background: var(--mer); color: var(--bleu); }
+.comptes tbody th { font-weight: 600; }
+.d-vert { color: #3f7a4a; font-weight: 600; }
+.d-rouge { color: var(--cire); font-weight: 600; }
+.d-neutre { color: var(--encre-pale); }
+.ligne-manque { background: var(--mer); }
+.sr-seul { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (max-width: 720px) {
+  .console-grille { grid-template-columns: minmax(0, 1fr); }
+  .comptes { display: block; overflow-x: auto; }
+}
