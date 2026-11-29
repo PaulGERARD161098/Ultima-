@@ -28,6 +28,7 @@ for (const titre of ['Orion', 'Orion — brouillon', 'Orion — réponse envoyé
 }
 assert.equal(joindreEtatConversation(messages, null), messages);
 const instructions = construireSysteme(scope, true, messages);
+assert.ok(instructions.includes('Ta version produit est Léo LV2.'));
 assert.ok(instructions.includes('tu n’as ni Gmail, ni Drive, ni agenda'));
 
 const plan = { titre: 'Traiter un appel fictif', etapes: ['Consigner la note', 'Préparer le brouillon', 'Créer le rappel'] };

@@ -78,9 +78,9 @@ const cartouche = page.locator('#leo-cartouche');
 verifier('Cartouche visible après le boot', await cartouche.isVisible());
 verifier('role="dialog" + aria-modal', await cartouche.evaluate((el) =>
   el.getAttribute('role') === 'dialog' && el.getAttribute('aria-modal') === 'true'));
-verifier('Titre « Léo » (aria-labelledby)', await cartouche.evaluate((el) => {
+verifier('Titre « Léo LV2 » (aria-labelledby)', await cartouche.evaluate((el) => {
   const t = document.getElementById(el.getAttribute('aria-labelledby'));
-  return Boolean(t) && t.textContent.trim() === 'Léo';
+  return Boolean(t) && t.textContent.trim() === 'Léo LV2';
 }));
 verifier('Blason boussole présent (SVG muet)', await page.locator('.leo-blason[aria-hidden="true"]').count() === 1);
 const salutation = (await page.locator('.leo-salutation').textContent())?.trim();
