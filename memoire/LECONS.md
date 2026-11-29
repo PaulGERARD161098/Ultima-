@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v135 2026-11-28 sha256:efc6aa409d08 -->
+<!-- lecons:empreinte v136 2026-11-29 sha256:5d21b2e75bcb -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -2482,6 +2482,14 @@ pas joué, et `rm -rf` a effacé l'original. Recréé de mémoire, puis revérif
 suivi avec `mv` seul ; vérifier que la cible existe (`test -f`) AVANT toute suppression ; jamais `-k` dans une chaîne.
 
 ## 5. Plusieurs dépôts, plusieurs séances
+
+**DEUX SÉANCES SUR UNE MÊME BRANCHE SE CASSENT L'UNE L'AUTRE : UNE PR, UNE SÉANCE QUI POUSSE** *(2026-11-29,
+Ultima #489)*. La CI venait de repartir. Deux séances réveillées par le même échec ont poussé le même
+correctif à une minute d'écart. La seconde a fusionné les deux versions en `-X theirs` : l'import était en
+double, `SyntaxError`, et une CI d'≈ 29 min a tourné pour rien sur la tête cassée. ⛔ **Avant de pousser sur une
+branche de PR, vérifier qu'aucune autre séance ne la pilote** (`list_sessions`, abonnement à la PR), et se
+désister nommément sinon. ⛔ **Après une fusion de branche faite par une autre séance, relancer les tests du
+fichier touché avant de croire la tête saine.**
 
 **UNE BIBLIOTHÈQUE DE PRIX APPARTIENT À UNE ENTITÉ : L'IDENTIFIER AVANT D'Y ÉCRIRE** *(2026-11-25,
 RenoDevis `banques_reno`)*. Paul a demandé de verser dans la bibliothèque les prix d'un devis KLIMA. Je les ai
