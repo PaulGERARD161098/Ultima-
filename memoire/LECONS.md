@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v138 2026-11-30 sha256:85f73781e8c5 -->
+<!-- lecons:empreinte v139 2026-11-30 sha256:6e6ea7c3d4bb -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -1783,6 +1783,20 @@ reste vert**, parce que le filet `verrouiller` retirait toute ligne portant un t
 le test vert par accident. On ne le sait qu'en cassant la garde seule.
 
 ## 3. Ce qu'on donne à Paul
+
+**ANNONCER CE QUE L'OUTIL VA FAIRE SANS L'AVOIR LU DANS LE CODE, C'EST ENVOYER UN DEVIS SUR TROIS**
+*(2026-11-30, RenoDevis, envois SOLA du soir, corrigé par RenoDevis#646).* Pour TOURNEBIZE (3 variantes) et TETZLAFF (2),
+la séance a dit à Paul « les variantes partent ensemble dans un seul mail » et a même posé `mode_offres` en base. Le
+regroupement en dossier ne visait que les devis IMPORTÉS en PDF (`estImport`) : chaque devis Devis express est parti
+seul. *Ce que cela a coûté* : deux clients avec une seule option sur trois et une sur deux, trois envois de rattrapage
+(dont un par le mail perso de Paul), une PR et trois relectures le soir même. La relecture indépendante a ensuite
+trouvé un lien client mort au premier envoi groupé, puis un dossier bloqué après un refus du prestataire : deux défauts
+qu'aucun test ne voyait.
+⛔ **La règle** : avant de dire à Paul ce qu'un écran ou un envoi va produire, on le LIT dans le chemin réel (ici
+`chargerDossierImport` → `ordonnerDossier`) ou on le joue sur le cas réel ; sinon on le dit « non vérifié ». Et après
+un envoi, on relit en base ce que chaque client a reçu (`messages_envoyes`, statut de CHAQUE devis), jamais le seul
+devis cliqué. Corollaire mesuré : un dossier ne regroupe que les devis d'un MÊME compte — un devis créé sous le compte
+de Paul pour un client de Matthieu part seul.
 
 **UN INTERRUPTEUR SE RELIT EN BASE AVANT D'ÊTRE CITÉ — PAS DANS LE DOC QUI LE DATE**
 *(2026-11-24, RenoDevis, devis SOMAS).* J'ai écrit à Paul « relances automatiques coupées depuis le
