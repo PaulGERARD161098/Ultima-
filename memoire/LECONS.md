@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v137 2026-11-29 sha256:cd2e8093fc86 -->
+<!-- lecons:empreinte v138 2026-11-30 sha256:f32cf39d0c06 -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -729,6 +729,18 @@ sur la PR en cours, à cause d'une recette qui lit la date du jour. Une note se 
 dans un prompt de reprise. Et une recette qui dépend de la date du jour reçoit une horloge fixe.
 
 ## 2. Les garde-fous, et leur silence
+
+**UNE ERREUR QUI N'EXISTE QUE DANS UN JOURNAL N'EST VUE PAR PERSONNE — ET `contains()` SUR DU JSONB VEUT UNE CHAÎNE**
+*(2026-11-30, RenoDevis #641)*. Le bilan du soir de la sentinelle SOLA n'est jamais
+parti du 25 au 29/11 : `.contains("evenements", [{ t: "erreur" }])` est sérialisé par
+postgrest-js en tableau Postgres (`cs.{[object Object]}`), que la base refuse. La
+fonction rattrapait l'exception (« tire et oublie ») et écrivait « statistiques du jour
+illisibles » dans les journaux Vercel, chaque soir, cinq fois. Paul ne l'a appris que par
+une question sans rapport (« pourquoi encore des blocages ? »). ⛔ **Sur une colonne jsonb,
+`contains()` reçoit `JSON.stringify(...)`, jamais un tableau JS** ; et **un garde-fou qui
+avale une panne doit la porter dans le message qu'il envoie** (le battement disait
+`ok:false`, mais aucun écran ni mail ne le relisait). Garde : test de source + sabotage B6
+dans `RenoDevis/tests/sabotage/sentinelle-sola.json`.
 
 **UN PROCESSUS TUÉ PAR LE CONTENEUR NE LAISSE RIEN — LE LANCEUR DOIT DIRE LE SIGNAL**
 *(2026-11-17, Ultima-, PR Ultima-#469).* La suite `Ultima-/tests/unit-supervision-verifs.mjs` est passée au rouge en CI
