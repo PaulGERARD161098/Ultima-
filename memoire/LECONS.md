@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v137 2026-11-29 sha256:cd2e8093fc86 -->
+<!-- lecons:empreinte v138 2026-11-30 sha256:85f73781e8c5 -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -729,6 +729,18 @@ sur la PR en cours, à cause d'une recette qui lit la date du jour. Une note se 
 dans un prompt de reprise. Et une recette qui dépend de la date du jour reçoit une horloge fixe.
 
 ## 2. Les garde-fous, et leur silence
+
+**PARTAGER LA BIBLIOTHÈQUE D'UN AUTRE COMPTE PAR REDIRECTION D'IDENTIFIANT OUVRE TOUT CE QU'ELLE CONTIENT**
+*(2026-11-30, RenoDevis, compte SOLA AIR PARIS, RenoDevis#644 corrigé par RenoDevis#648).* Pour que Paris réutilise
+les fiches de SOLA GROUPE sans copie, `artisanDocuments()` renvoyait l'identifiant de SOLA GROUPE, et la route des
+pièces redirigeait vers lui APRÈS le contrôle d'accès. Tests verts, production READY : le contrôle de Léo a montré
+qu'une empreinte connue suffisait alors à joindre au mail d'un client Paris un devis fournisseur (prix d'achat) ou
+un tarif net de SOLA GROUPE. *Ce que cela a coûté* : une faille en production pendant environ deux heures et une PR
+de correction ; aucune pièce privée jointe (les trois pièces des deux dossiers Paris relues en base).
+⛔ **La règle** : partager des pièces entre deux comptes se fait par LISTE BLANCHE de ce qui est partageable (ici :
+fiches techniques et catalogues hors tarif net, moins les devis fournisseurs), jamais en substituant l'identifiant
+du propriétaire ; l'écriture reste chez le compte qui agit. Et le test se pose du côté où l'on peut contourner :
+une pièce privée connue doit être refusée, et en préparation d'envoi elle bloque au lieu de disparaître.
 
 **UN PROCESSUS TUÉ PAR LE CONTENEUR NE LAISSE RIEN — LE LANCEUR DOIT DIRE LE SIGNAL**
 *(2026-11-17, Ultima-, PR Ultima-#469).* La suite `Ultima-/tests/unit-supervision-verifs.mjs` est passée au rouge en CI
