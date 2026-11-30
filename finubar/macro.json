@@ -1,5 +1,5 @@
 {
-  "le": "2026-11-29",
+  "le": "2026-11-30",
   "projets": [
     {
       "ok": true,
@@ -52,7 +52,7 @@
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
+        "lecture_le": "2026-11-30T21:17:59.527Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -65,8 +65,8 @@
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 60,
-      "jours_en_attente": 137,
+      "jours_depuis_maj": 61,
+      "jours_en_attente": 138,
       "rang": 0
     },
     {
@@ -126,7 +126,7 @@
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
+        "lecture_le": "2026-11-30T21:17:59.527Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -139,8 +139,8 @@
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 54,
-      "jours_en_attente": 117,
+      "jours_depuis_maj": 55,
+      "jours_en_attente": 118,
       "rang": 0
     },
     {
@@ -238,7 +238,7 @@
       "mesure_le": "2026-11-03",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
+        "lecture_le": "2026-11-30T21:17:59.516Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -251,114 +251,8 @@
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 38,
-      "jours_en_attente": 117,
-      "rang": 0
-    },
-    {
-      "ok": true,
-      "motif": "",
-      "depot": "PaulGERARD161098/RenoDevis",
-      "grain": {
-        "projet": "RénoDevis",
-        "depot": "PaulGERARD161098/RenoDevis",
-        "cap": "Le devis part, se relance tout seul tant qu'il n'est pas signé, se signe et s'encaisse — sans que Paul y touche.",
-        "rattache_a": "CADRAGE-2026-09-15-corpus-rapprochement.md §9–13 (socle livré, voix/PDF, maquette reçue et implantation) · REPRISE-PILOTE-V3.md · LOT-PILOTE-2026-09-14.md · ROADMAP-2026-09-03-audit-pac.md (l'audit PAC, et la procédure de V0) · ROADMAP-RENORELANCE.md · RenoBoost/ROADMAP-MASTER.md (jalon 1, boucle A) · docs/whatsapp/roadmap-implementation.md (état WhatsApp courant)",
-        "etat": "en_cours",
-        "jalon": {
-          "nom": "Jalon 1 boucle A — le premier euro encaissé",
-          "critere_de_sortie": "un `1` dans la table `paiements` (0 aujourd'hui)"
-        },
-        "dernier_arret": {
-          "le": "2026-11-12",
-          "quoi": "11–12/11 : Devis express (branche de #525, non fusionnée ; `main` inchangé, tête 39cd82b) — accueil à quatre blocs avec « Créer un devis » doré, contrôle de Léo corrigé (marques…",
-          "commit": "39cd82b4b4192f3ad2e0232b2533357aad7e3eae"
-        },
-        "prochaine_action": "Paul décide quand Matthieu essaie Devis express sur la préversion de #525 (rien ne lui est envoyé sans ce go) ; puis go de Paul pour fusionner #525 (le moteur partagé décale les…",
-        "bloque_par": [
-          "Relances automatiques BLOQUÉES depuis le 21/10 (interrupteur relances:envoi-auto, fermé par défaut) : la réouverture est une décision de Paul, après relecture de la file. Avant…",
-          "KYC Stripe de SOLA (A6b) : 0 compte sur 2 peut encaisser (remesuré le 23/10 07:56 UTC). Il s'ouvre après la création des comptes réels par le cron ; le KYC réel reste à l'artisan…",
-          "A6a : clé sk_live_ annoncée posée par Paul le 23/10, mais le battement du 04/11 06:30 UTC dit encore test:true et les deux comptes connectés sont ceux de test (mesuré le 04/11)…",
-          "Verdict de Paul sur la DENSITÉ : liste du cockpit (PR #160) et blocs d'un modèle retenu. Les tests prouvent la conformité, pas la lisibilité."
-        ],
-        "en_attente_depuis": "2026-08-17",
-        "boucles_ouvertes": [
-          {
-            "quoi": "Coûts fixes (21/10, boucle pilotée depuis Ultima-/CLAUDE.md « BUDGET FIXE ») : ci.yml saute npm test, poppler et le corpus quand seuls des .md changent (≈ 146 s sur 478, run…",
-            "depuis": "2026-10-21"
-          },
-          {
-            "quoi": "Étude d’économies : 0 devis chiffré dans l’app au 13/10, donc aucun PDF réel ; 0 audit tracé (devis.extra.audit_pac).",
-            "depuis": "2026-10-13"
-          },
-          {
-            "quoi": "Canal WhatsApp ABANDONNÉ (Paul, 11/11 : « ça n'a pas donné satisfaction ») : techno archivée dans Ultima-/zohshia/canal-whatsapp/TECHNO.md ; lot 1 retiré sur la branche de #525…",
-            "depuis": "2026-10-14"
-          },
-          {
-            "quoi": "Synchro Gmail : un mail-devis devient une ligne de journal sur la fiche RB (43 posées), plus aucun dossier RD — prouvé au cron du 21/10. Boucle close le 21/10 (5 dossiers sans…",
-            "depuis": "2026-10-10"
-          },
-          {
-            "quoi": "Ordre (Paul, 10/10) : ZOH plan et base faits le 10/10, puis J4, puis la série ZOH (report déclaré dans Ultima), puis l'étoile « Réno sur WhatsApp » après W1.",
-            "depuis": "2026-10-09"
-          },
-          {
-            "quoi": "Devis pro : ligne vue en production par Paul le 09/10, aucun devis pro émis (0). Logo non imprimé ; mentions B2B à faire relire par un comptable.",
-            "depuis": "2026-10-08"
-          },
-          {
-            "quoi": "Série ZOH : 32 conflits réels au 10/10, dont 25 dans les fichiers de J4. Rafraîchie juste après J4 (Ultima, CADRAGE-2026-10-10-zohshia-mise-a-jour.md).",
-            "depuis": "2026-10-08"
-          },
-          {
-            "quoi": "Dictée qui suit les pauses (#311) : non prouvée sur téléphone (le harnais simule les coupures). Recette = une dictée réelle de Paul ou Matthieu, avec des pauses.",
-            "depuis": "2026-10-08"
-          },
-          {
-            "quoi": "Dater les tarifs fournisseur : 112 prix d'achat SOLA sans date, donc inutilisables (CADRAGE-2026-10-08-equivalences-references.md §7). Prochaine action jusqu'au 08/10.",
-            "depuis": "2026-10-08"
-          },
-          {
-            "quoi": "101 branches mortes à supprimer (65 non fusionnées + 36 fusionnées, liste avec SHA) : suppression refusée par le garde-fou de la séance ; Paul choisit entre une règle…",
-            "depuis": "2026-10-08"
-          }
-        ],
-        "maj": "2026-11-12"
-      },
-      "recits": [
-        "dernier_arret.quoi",
-        "prochaine_action",
-        "bloque_par[]",
-        "boucles_ouvertes[].quoi"
-      ],
-      "ciel": "renoboost-ia",
-      "hors_seance": true,
-      "reprise": true,
-      "derive": {
-        "tete": "570f38e",
-        "tete_le": "2026-11-12T08:26:23+00:00",
-        "commits_depuis": 52,
-        "commit_inconnu": false
-      },
-      "mesure_le": "2026-11-12",
-      "controle": {
-        "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
-        "statut": "non_examine",
-        "examines": [],
-        "non_examines": [
-          "derive_git",
-          "rappel",
-          "pr",
-          "controles",
-          "permissions",
-          "dependances"
-        ]
-      },
-      "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 17,
-      "jours_en_attente": 104,
+      "jours_depuis_maj": 39,
+      "jours_en_attente": 118,
       "rang": 0
     },
     {
@@ -443,16 +337,16 @@
       "hors_seance": false,
       "reprise": false,
       "derive": {
-        "tete": "8460915",
-        "tete_le": "2026-11-29T20:11:04+00:00",
-        "commits_depuis": 5,
+        "tete": "717eda7",
+        "tete_le": "2026-11-30T20:26:47+01:00",
+        "commits_depuis": 8,
         "commit_inconnu": false
       },
-      "mesure_le": "2026-11-29",
+      "mesure_le": "2026-11-30",
       "controle": {
         "type": "disque",
         "statut": "lu",
-        "lecture_le": "2026-11-29T20:11:22.390Z",
+        "lecture_le": "2026-11-30T21:17:59.515Z",
         "examines": [
           "FINUBAR.md",
           "derive_git"
@@ -464,8 +358,8 @@
           "dependances"
         ]
       },
-      "jours_depuis_maj": 1,
-      "jours_en_attente": 101,
+      "jours_depuis_maj": 2,
+      "jours_en_attente": 102,
       "rang": 0
     },
     {
@@ -557,7 +451,7 @@
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
+        "lecture_le": "2026-11-30T21:17:59.527Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -570,8 +464,8 @@
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 51,
-      "jours_en_attente": 100,
+      "jours_depuis_maj": 52,
+      "jours_en_attente": 101,
       "rang": 0
     },
     {
@@ -629,7 +523,7 @@
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
+        "lecture_le": "2026-11-30T21:17:59.527Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -642,8 +536,8 @@
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 47,
-      "jours_en_attente": 100,
+      "jours_depuis_maj": 48,
+      "jours_en_attente": 101,
       "rang": 0
     },
     {
@@ -705,7 +599,7 @@
       "mesure_le": "2026-11-03",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
+        "lecture_le": "2026-11-30T21:17:59.527Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -718,8 +612,8 @@
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 38,
-      "jours_en_attente": 82,
+      "jours_depuis_maj": 39,
+      "jours_en_attente": 83,
       "rang": 0
     },
     {
@@ -764,7 +658,7 @@
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
+        "lecture_le": "2026-11-30T21:17:59.527Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -777,8 +671,8 @@
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 60,
-      "jours_en_attente": 80,
+      "jours_depuis_maj": 61,
+      "jours_en_attente": 81,
       "rang": 0
     },
     {
@@ -822,7 +716,7 @@
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-11-29T20:11:22.394Z",
+        "lecture_le": "2026-11-30T21:17:59.527Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -835,9 +729,115 @@
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 60,
-      "jours_en_attente": 67,
+      "jours_depuis_maj": 61,
+      "jours_en_attente": 68,
       "rang": 0
+    },
+    {
+      "ok": true,
+      "motif": "",
+      "depot": "PaulGERARD161098/RenoDevis",
+      "grain": {
+        "projet": "RénoDevis",
+        "depot": "PaulGERARD161098/RenoDevis",
+        "cap": "Le devis part, se relance tout seul tant qu'il n'est pas signé, se signe et s'encaisse — sans que Paul y touche.",
+        "rattache_a": "CADRAGE-2026-09-15-corpus-rapprochement.md §9–13 (socle livré, voix/PDF, maquette reçue et implantation) · REPRISE-PILOTE-V3.md · LOT-PILOTE-2026-09-14.md · ROADMAP-2026-09-03-audit-pac.md (l'audit PAC, et la procédure de V0) · ROADMAP-RENORELANCE.md · RenoBoost/ROADMAP-MASTER.md (jalon 1, boucle A) · docs/whatsapp/roadmap-implementation.md (état WhatsApp courant)",
+        "etat": "en_cours",
+        "jalon": {
+          "nom": "Jalon 1 boucle A — le premier euro encaissé",
+          "critere_de_sortie": "un `1` dans la table `paiements` (0 aujourd'hui)"
+        },
+        "dernier_arret": {
+          "le": "2026-11-30",
+          "quoi": "30/11 nuit : #646 (variantes Devis express en un dossier) et #651 (SOLA sans copie auto) fusionnées, prod READY ; envois SOLA du jour faits.",
+          "commit": "05912e2c07fb907c7ec3b764ddb61d4aede84f0f"
+        },
+        "prochaine_action": "Boucle « page d'envoi revue » : cadrage 6 points et maquette d'abord (détail : bloc du 30/11 nuit en tête de ce fichier).",
+        "bloque_par": [
+          "VITRINE renodevis.fr — en ligne depuis le 15/11 sur https://renodevis-vitrine.vercel.app. Gestes restants de Paul dans le projet renodevis-vitrine : (1) carte Web Analytics →…",
+          "#563 (fiche métier générique) : valider avec Henry les trois tournures du mail J+7 — « produits », « le prix affiché », « du matériel et de la pose » — puis go fusion. Sans elle…",
+          "Relances SOLA (mesuré le 23/11 vers 22:40 UTC) : l'interrupteur relances:envoi-auto est OUVERT pour SOLA depuis le 22/11 23:00 UTC, mais seulement pour les devis créés après cette…",
+          "KYC Stripe de SOLA (A6b) : 0 compte sur 2 peut encaisser (remesuré le 23/10 07:56 UTC). Il s'ouvre après la création des comptes réels par le cron ; le KYC réel reste à l'artisan…",
+          "A6a : clé sk_live_ annoncée posée par Paul le 23/10, mais le battement du 04/11 06:30 UTC dit encore test:true et les deux comptes connectés sont ceux de test (mesuré le 04/11)…",
+          "Verdict de Paul sur la DENSITÉ : liste du cockpit (PR #160) et blocs d'un modèle retenu. Les tests prouvent la conformité, pas la lisibilité."
+        ],
+        "en_attente_depuis": "2026-08-17",
+        "boucles_ouvertes": [
+          {
+            "quoi": "Refonte du parcours : L2/L3/L4 livrés (#630), Devis express 5 gestes (#635), É2 (#636) ; L1 reporté ; L5 recette SMS à jouer par Paul. Réserves É2 nommées : D1, C4, C5, M3, M4, M5…",
+            "depuis": ""
+          },
+          {
+            "quoi": "Devis express après #549 (13/11) : le restant, code et données, est listé et daté dans REPRISE-2026-11-13-devis-express-restant.md. Rien n’y bloque l’usage ; chaque ligne se relit…",
+            "depuis": "2026-11-13"
+          },
+          {
+            "quoi": "Coûts fixes (21/10, boucle pilotée depuis Ultima-/CLAUDE.md « BUDGET FIXE ») : ci.yml saute npm test, poppler et le corpus quand seuls des .md changent (≈ 146 s sur 478, run…",
+            "depuis": "2026-10-21"
+          },
+          {
+            "quoi": "Étude d’économies : 0 devis chiffré dans l’app au 13/10, donc aucun PDF réel ; 0 audit tracé (devis.extra.audit_pac).",
+            "depuis": "2026-10-13"
+          },
+          {
+            "quoi": "Canal WhatsApp ABANDONNÉ (Paul, 11/11 : « ça n'a pas donné satisfaction ») : techno archivée dans Ultima-/zohshia/canal-whatsapp/TECHNO.md ; lot 1 retiré sur la branche de #525…",
+            "depuis": "2026-10-14"
+          },
+          {
+            "quoi": "Synchro Gmail : un mail-devis devient une ligne de journal sur la fiche RB (43 posées), plus aucun dossier RD — prouvé au cron du 21/10. Boucle close le 21/10 (5 dossiers sans…",
+            "depuis": "2026-10-10"
+          },
+          {
+            "quoi": "Ordre (Paul, 10/10) : ZOH plan et base faits le 10/10, puis J4, puis la série ZOH (report déclaré dans Ultima), puis l'étoile « Réno sur WhatsApp » après W1.",
+            "depuis": "2026-10-09"
+          },
+          {
+            "quoi": "Devis pro : ligne vue en production par Paul le 09/10, aucun devis pro émis (0). Logo non imprimé ; mentions B2B à faire relire par un comptable.",
+            "depuis": "2026-10-08"
+          },
+          {
+            "quoi": "Série ZOH : 32 conflits réels au 10/10, dont 25 dans les fichiers de J4. Rafraîchie juste après J4 (Ultima, CADRAGE-2026-10-10-zohshia-mise-a-jour.md).",
+            "depuis": "2026-10-08"
+          },
+          {
+            "quoi": "Dictée qui suit les pauses (#311) : non prouvée sur téléphone (le harnais simule les coupures). Recette = une dictée réelle de Paul ou Matthieu, avec des pauses.",
+            "depuis": "2026-10-08"
+          }
+        ],
+        "maj": "2026-11-16"
+      },
+      "recits": [
+        "bloque_par[]",
+        "boucles_ouvertes[].quoi"
+      ],
+      "ciel": "renoboost-ia",
+      "hors_seance": false,
+      "reprise": false,
+      "derive": {
+        "tete": null,
+        "tete_le": null,
+        "commits_depuis": 0,
+        "commit_inconnu": false
+      },
+      "mesure_le": "2026-11-30",
+      "controle": {
+        "type": "disque",
+        "statut": "lu",
+        "lecture_le": "2026-11-30T21:17:59.527Z",
+        "examines": [
+          "FINUBAR.md",
+          "derive_git"
+        ],
+        "non_examines": [
+          "pr",
+          "controles",
+          "permissions",
+          "dependances"
+        ]
+      },
+      "jours_depuis_maj": 14,
+      "jours_en_attente": 105,
+      "rang": 2
     }
   ],
   "macro": {
@@ -845,11 +845,11 @@
     "lisibles": 10,
     "illisibles": 0,
     "hors_seance": 0,
-    "repris": 9,
+    "repris": 8,
     "en_cours": 8,
     "en_attente_de_paul": 2,
     "au_repos": 0,
-    "derives": 10,
+    "derives": 9,
     "commits_inconnus": 0,
     "boucles_ouvertes": 47,
     "gestes_de_paul": [
@@ -924,22 +924,6 @@
       {
         "projet": "RénoBoost",
         "geste": "Rendre le ruleset de main ACTIF : il ne mord pas (ACTIONS-PAUL.md) — 11/09"
-      },
-      {
-        "projet": "RénoDevis",
-        "geste": "Relances automatiques BLOQUÉES depuis le 21/10 (interrupteur relances:envoi-auto, fermé par défaut) : la réouverture est une décision de Paul, après relecture de la file. Avant…"
-      },
-      {
-        "projet": "RénoDevis",
-        "geste": "KYC Stripe de SOLA (A6b) : 0 compte sur 2 peut encaisser (remesuré le 23/10 07:56 UTC). Il s'ouvre après la création des comptes réels par le cron ; le KYC réel reste à l'artisan…"
-      },
-      {
-        "projet": "RénoDevis",
-        "geste": "A6a : clé sk_live_ annoncée posée par Paul le 23/10, mais le battement du 04/11 06:30 UTC dit encore test:true et les deux comptes connectés sont ceux de test (mesuré le 04/11)…"
-      },
-      {
-        "projet": "RénoDevis",
-        "geste": "Verdict de Paul sur la DENSITÉ : liste du cockpit (PR #160) et blocs d'un modèle retenu. Les tests prouvent la conformité, pas la lisibilité."
       },
       {
         "projet": "Ultima",
@@ -1064,6 +1048,30 @@
       {
         "projet": "DATA RÉNO",
         "geste": "⚠️ Deux PC : seul C:\\Users\\User envoie ; le PC « pagge » a un .env incomplet et n'envoie jamais"
+      },
+      {
+        "projet": "RénoDevis",
+        "geste": "VITRINE renodevis.fr — en ligne depuis le 15/11 sur https://renodevis-vitrine.vercel.app. Gestes restants de Paul dans le projet renodevis-vitrine : (1) carte Web Analytics →…"
+      },
+      {
+        "projet": "RénoDevis",
+        "geste": "#563 (fiche métier générique) : valider avec Henry les trois tournures du mail J+7 — « produits », « le prix affiché », « du matériel et de la pose » — puis go fusion. Sans elle…"
+      },
+      {
+        "projet": "RénoDevis",
+        "geste": "Relances SOLA (mesuré le 23/11 vers 22:40 UTC) : l'interrupteur relances:envoi-auto est OUVERT pour SOLA depuis le 22/11 23:00 UTC, mais seulement pour les devis créés après cette…"
+      },
+      {
+        "projet": "RénoDevis",
+        "geste": "KYC Stripe de SOLA (A6b) : 0 compte sur 2 peut encaisser (remesuré le 23/10 07:56 UTC). Il s'ouvre après la création des comptes réels par le cron ; le KYC réel reste à l'artisan…"
+      },
+      {
+        "projet": "RénoDevis",
+        "geste": "A6a : clé sk_live_ annoncée posée par Paul le 23/10, mais le battement du 04/11 06:30 UTC dit encore test:true et les deux comptes connectés sont ceux de test (mesuré le 04/11)…"
+      },
+      {
+        "projet": "RénoDevis",
+        "geste": "Verdict de Paul sur la DENSITÉ : liste du cockpit (PR #160) et blocs d'un modèle retenu. Les tests prouvent la conformité, pas la lisibilité."
       }
     ]
   },
@@ -1081,12 +1089,12 @@
       "PaulGERARD161098/DATARENO-"
     ],
     "controles": [
-      "PaulGERARD161098/Ultima-"
+      "PaulGERARD161098/Ultima-",
+      "PaulGERARD161098/RenoDevis"
     ],
     "inaccessibles": [],
     "non_examines": [
       "PaulGERARD161098/RenoBoost",
-      "PaulGERARD161098/RenoDevis",
       "PaulGERARD161098/RenoAgenda",
       "PaulGERARD161098/RenoPredict",
       "PaulGERARD161098/renoboost-console",
@@ -1149,13 +1157,6 @@
         "signal": 1
       },
       {
-        "id": "PaulGERARD161098/RenoDevis",
-        "libelle": "RénoDevis",
-        "constellation": "en_cours",
-        "ciel": "renoboost-ia",
-        "signal": 1
-      },
-      {
         "id": "PaulGERARD161098/Ultima-",
         "libelle": "Ultima",
         "constellation": "en_cours",
@@ -1196,6 +1197,13 @@
         "constellation": "en_attente_de_paul",
         "ciel": "alpha",
         "signal": 1
+      },
+      {
+        "id": "PaulGERARD161098/RenoDevis",
+        "libelle": "RénoDevis",
+        "constellation": "en_cours",
+        "ciel": "renoboost-ia",
+        "signal": 0
       }
     ],
     "relations": []
@@ -1217,6 +1225,6 @@
     "reprise": true,
     "mesure_le": "2026-11-03",
     "alerte": true,
-    "phrase": "(mesure du 2026-11-03, reprise : dépôt de référence absent de cette séance) ZOH SHIA — ⚠️ EN RETARD : RénoDevis a avancé de 706 commit(s) depuis la série (f1f9fb3 → c84c002) (clone relevé le 2026-11-02 20:54 UTC), dont 244 sur des fichiers qu'elle retouche (133 fichier(s)) : l'extraction refusera probablement. Report décidé le 2026-10-10 : rafraîchir juste après J4 (la formule de l'instance de référence devenue paramètres du pro) — 25 des 32 conflits sont dans les fichiers que J4 réécrit ; rafraîchie avant, la série le serait deux fois (arbitrage de Paul) (TECHNO §8)."
+    "phrase": "(mesure du 2026-11-03, reprise : commit de base inconnu du clone local (le récupérer : git fetch)) ZOH SHIA — ⚠️ EN RETARD : RénoDevis a avancé de 706 commit(s) depuis la série (f1f9fb3 → c84c002) (clone relevé le 2026-11-02 20:54 UTC), dont 244 sur des fichiers qu'elle retouche (133 fichier(s)) : l'extraction refusera probablement. Report décidé le 2026-10-10 : rafraîchir juste après J4 (la formule de l'instance de référence devenue paramètres du pro) — 25 des 32 conflits sont dans les fichiers que J4 réécrit ; rafraîchie avant, la série le serait deux fois (arbitrage de Paul) (TECHNO §8)."
   }
 }
