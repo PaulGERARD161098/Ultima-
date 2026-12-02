@@ -42,6 +42,12 @@ d'œil, sans réseau : même sceau, mêmes leçons.
    autres comme un fichier local — un renvoi mort qui a l'air valide. *Payé le
    02/10 : sept chemins nus, trouvés un par un par la relecture Codex, ont coûté
    deux tours de propagation (v59 → v60 → v61) sur les dix dépôts.*
+   ⛔ **Un dépôt en stase se saute** *(Paul, 02/12/2026)* : si son entrée de
+   `finubar/depots.json` porte `stase`, on n'y pousse ni commit ni PR. Sa copie
+   reste à la version du jour de la stase, et le compte rendu de propagation le
+   nomme. À la levée — le champ retiré — un passage le ramène à la version
+   courante. Son clone reste requis par `lecons-chemins.mjs`, qui le lit sans y
+   écrire.
 4. **Le dire dans le commit du travail** qui a révélé la leçon — pas dans un
    commit séparé « docs » qu'on écrit un autre jour, et qu'on n'écrit donc pas.
 

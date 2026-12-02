@@ -413,6 +413,10 @@ les pointe. Cadrage : `CADRAGE-FINUBAR.md` · mode d'emploi :
 - **Si le rappel annonce une dérive** (« ce dépôt a avancé de N commits depuis
   cette note »), on **vérifie avant de croire**, puis on corrige le grain.
 - **L'état d'ensemble** : `node finubar/collecter.mjs`, ou l'écran `/finubar`.
+- **Un dépôt en stase ne reçoit rien** *(Paul, 02/12/2026)* : champ `stase` sur
+  son entrée de `finubar/depots.json`, section « DÉPÔT EN STASE » en tête de son
+  `CLAUDE.md`. Aucune propagation n'y entre — LEÇONS, charte de Léo, règle
+  transverse, grain. Au 02/12 : RenoAgenda et RenoPredict. Levée par Paul seul.
 
 ⛔ **Trois choses à ne jamais défaire** — elles sont ce qui empêche Finubar de
 devenir des fichiers périmés qu'on croit : le grain se tient **en fin** de
