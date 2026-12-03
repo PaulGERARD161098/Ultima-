@@ -988,7 +988,7 @@
     var blason = BLASONS[config.blason] || svgBoussole;
     entete.appendChild(blason());
     var titres = el('div', 'leo-titres');
-    var titre = el('h2', 'leo-titre', 'Léo');
+    var titre = el('h2', 'leo-titre', 'Léo LV2');
     titre.id = 'leo-titre';
     titres.appendChild(titre);
     titres.appendChild(el('p', 'leo-salutation', config.salutation || 'Bienvenue, Paul.'));
