@@ -1,3 +1,11 @@
+# 5 décembre 2026 — devis clim SOLA Lyon, deux leçons sur les devis et la projection de Léo
+
+Séance de devis SOLA GROUPE (Lyon) menée depuis Ultima : Lepercq (3 devis contrôlés, dossier d'implantation, dossier AG), Ouaissa (2 devis v2 avec pompes de relevage et ligne électrique en option, dossier d'implantation), relances ALM et KLIMA en brouillon. Fichiers clients hors dépôt. Dans le dépôt : leçons v140 (devis hors moteur ; projection des compétences), style KLIMA dans `email-naturel`, PR #498.
+
+**Prochaine action :** inchangée pour Ultima ; côté SOLA, intégrer la réponse KLIMA (AY42, AY35, MXZ-3F68VF5) aux devis Lepercq et Ouaissa.
+
+---
+
 # 29 novembre 2026 (soir) — Léo en ligne : cadrage et maquette validés
 
 Paul, 29/11 : une interface propre à Léo dans Ultima, en ligne, branchée à ses comptes, avec un orchestrateur par projet pro sous Léo (RénoBoost d'abord). Cadrage 6 points validé, maquette validée (forme reportée). Livré : `design/preview-leo-console.{html,css,js}` sur `claude/leo-en-ligne-maquette`, PR #492 en brouillon ; rendu contrôlé bureau et mobile. `data.gouv` et `Context7` restent reportés (roadmap §4) ; le raccord Gmail + Agenda réutilisera le patron OAuth de `api/_lib/drive.js`.
@@ -79,11 +87,11 @@ Brique `zohshia/plateforme-paiement-artisan/` : contrat neutre, moteur détermin
     "critere_de_sortie": "Léo écrit sans demander dans l'anneau vert et rien au-delà ; chaque écriture journalisée avant l'acte et défaisable d'un clic. ✅ PROUVÉ EN PRODUCTION le 04/10 à 16:11 UTC pour l'anneau vert : une trace, tentee (16:11:39, avant l'acte) → reussie (16:11:40) → defaite (16:11:54). ✅ « Rien au-delà » constaté le même jour : « Supprime l'idée GLANEUR » → Léo refuse, 0 ligne nouvelle dans leo_ecritures, l'idée est toujours là. ⚠️ Prouvé par ABSENCE d'outil (Léo n'a aucun outil de suppression) — le mécanisme « demander puis agir sur clic » n'a pas d'outil orange à éprouver, il n'est donc PAS prouvé."
   },
   "dernier_arret": {
-    "le": "2026-11-29",
-    "commit": "51bc197d",
-    "quoi": "29/11 (soir) : maquette « Léo en ligne » validée par Paul (écran de Léo, chaîne Léo → orchestrateur RénoBoost → spécialistes, comptes et niveaux de droit) ; premiers comptes : Gmail + Agenda en lecture et brouillon, Stripe laissé ; data.gouv et Context7 restent reportés (28/11). PR #492 en brouillon : design/ est hors déploiement Vercel (.vercelignore l.44), donc captures et non aperçu. La forme graphique est reprise plus tard (Paul)."
+    "le": "2026-12-05",
+    "commit": "c4eef97",
+    "quoi": "05/12 : séance devis SOLA Lyon (hors produit) ; leçons v140 et style KLIMA poussés sur claude/lecon-devis-sola-1205, PR #498 verte. Avant : 29/11 (soir) : maquette « Léo en ligne » validée par Paul (écran de Léo, chaîne Léo → orchestrateur RénoBoost → spécialistes, comptes et niveaux de droit) ; premiers comptes : Gmail + Agenda en lecture et brouillon, Stripe laissé ; data.gouv et Context7 restent reportés (28/11). PR #492 en brouillon : design/ est hors déploiement Vercel (.vercelignore l.44), donc captures et non aperçu. La forme graphique est reprise plus tard (Paul)."
   },
-  "prochaine_action": "Raccord Gmail + Agenda en LECTURE seule côté serveur, sur le modèle de api/_lib/drive.js (PKCE, jeton de rafraîchissement chiffré AES-256-GCM, clé hors base, scope minimal), puis brouillons ; envoi réel verrouillé. Gate : Paul crée les identifiants OAuth Google — et l'écran de consentement doit être hors mode « test » (jeton à 7 jours sinon : à vérifier à la source officielle). En parallèle sur la file : constater l'en-tête @leo dans une séance neuve ; Sirene dans prospection (ROADMAP-2026-11-28 §3.1) ; propager LECONS v135 dans les 9 dépôts.",
+  "prochaine_action": "Raccord Gmail + Agenda en LECTURE seule côté serveur, sur le modèle de api/_lib/drive.js (PKCE, jeton de rafraîchissement chiffré AES-256-GCM, clé hors base, scope minimal), puis brouillons ; envoi réel verrouillé. Gate : Paul crée les identifiants OAuth Google — et l'écran de consentement doit être hors mode « test » (jeton à 7 jours sinon : à vérifier à la source officielle). En parallèle sur la file : constater l'en-tête @leo dans une séance neuve ; Sirene dans prospection (ROADMAP-2026-11-28 §3.1) ; propager LECONS v140 dans les 9 dépôts.",
   "bloque_par": [
     "Identifiants OAuth Google (Gmail + Agenda) — geste de Paul : créer le client OAuth et choisir le statut de l'écran de consentement ; sans eux, aucun raccord réel.",
     "Fusion de la PR #492 (maquette) — accord de Paul.",
