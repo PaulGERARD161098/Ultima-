@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v139 2026-12-05 sha256:fd235e723060 -->
+<!-- lecons:empreinte v140 2026-12-05 sha256:7840d6de191e -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -742,6 +742,13 @@ sur la PR en cours, à cause d'une recette qui lit la date du jour. Une note se 
 dans un prompt de reprise. Et une recette qui dépend de la date du jour reçoit une horloge fixe.
 
 ## 2. Les garde-fous, et leur silence
+
+**MODIFIER UN `SKILL.md` IMPOSE DE REPUBLIER LA PROJECTION DE LÉO, DANS LE MÊME COMMIT**
+*(2026-12-05, Ultima-#498).* J'ai ajouté le style des demandes de prix KLIMA à
+`.claude/skills/email-naturel/SKILL.md` et poussé sans relancer `node outils/publier-competences-leo.mjs`.
+Le job `unit` est tombé (`unit-leo-competences` : « projection périmée »), ce qui a coûté une exécution de CI
+et un commit de rattrapage. ⛔ **La règle** : toute retouche d'une compétence publiée se termine par
+`node outils/publier-competences-leo.mjs` puis `node tests/unit-leo-competences.mjs` en local, avant de pousser.
 
 **PARTAGER LA BIBLIOTHÈQUE D'UN AUTRE COMPTE PAR REDIRECTION D'IDENTIFIANT OUVRE TOUT CE QU'ELLE CONTIENT**
 *(2026-11-30, RenoDevis, compte SOLA AIR PARIS, RenoDevis#644 corrigé par RenoDevis#648).* Pour que Paris réutilise
