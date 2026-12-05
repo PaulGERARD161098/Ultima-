@@ -4,7 +4,7 @@
 // l'IMPORTER pour que Vercel l'embarque dans le paquet de la fonction, et
 // que `api/_lib/` est le seul motif d'import éprouvé en production ici.
 export default {
-  "le": "2026-12-02",
+  "le": "2026-12-05",
   "projets": [
     {
       "ok": true,
@@ -101,7 +101,7 @@ export default {
       "mesure_le": "2026-11-03",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-12-02T14:25:49.826Z",
+        "lecture_le": "2026-12-05T17:40:31.204Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -114,8 +114,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 41,
-      "jours_en_attente": 120,
+      "jours_depuis_maj": 44,
+      "jours_en_attente": 123,
       "rang": 0
     },
     {
@@ -207,7 +207,7 @@ export default {
       "mesure_le": "2026-11-12",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-12-02T14:25:49.826Z",
+        "lecture_le": "2026-12-05T17:40:31.204Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -220,8 +220,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 20,
-      "jours_en_attente": 107,
+      "jours_depuis_maj": 23,
+      "jours_en_attente": 110,
       "rang": 0
     },
     {
@@ -313,7 +313,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-12-02T14:25:49.841Z",
+        "lecture_le": "2026-12-05T17:40:31.221Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -326,8 +326,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 54,
-      "jours_en_attente": 103,
+      "jours_depuis_maj": 57,
+      "jours_en_attente": 106,
       "rang": 0
     },
     {
@@ -385,7 +385,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-12-02T14:25:49.841Z",
+        "lecture_le": "2026-12-05T17:40:31.221Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -398,8 +398,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 50,
-      "jours_en_attente": 103,
+      "jours_depuis_maj": 53,
+      "jours_en_attente": 106,
       "rang": 0
     },
     {
@@ -461,7 +461,7 @@ export default {
       "mesure_le": "2026-11-03",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-12-02T14:25:49.841Z",
+        "lecture_le": "2026-12-05T17:40:31.221Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -474,8 +474,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 41,
-      "jours_en_attente": 85,
+      "jours_depuis_maj": 44,
+      "jours_en_attente": 88,
       "rang": 0
     },
     {
@@ -520,7 +520,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-12-02T14:25:49.841Z",
+        "lecture_le": "2026-12-05T17:40:31.221Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -533,8 +533,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 63,
-      "jours_en_attente": 83,
+      "jours_depuis_maj": 66,
+      "jours_en_attente": 86,
       "rang": 0
     },
     {
@@ -578,7 +578,7 @@ export default {
       "mesure_le": "2026-10-18",
       "controle": {
         "type": "github",
-        "lecture_le": "2026-12-02T14:25:49.841Z",
+        "lecture_le": "2026-12-05T17:40:31.221Z",
         "statut": "non_examine",
         "examines": [],
         "non_examines": [
@@ -591,8 +591,8 @@ export default {
         ]
       },
       "motif_controle": "repli GitHub désactivé",
-      "jours_depuis_maj": 63,
-      "jours_en_attente": 70,
+      "jours_depuis_maj": 66,
+      "jours_en_attente": 73,
       "rang": 0
     },
     {
@@ -610,9 +610,9 @@ export default {
           "critere_de_sortie": "Léo écrit sans demander dans l'anneau vert et rien au-delà ; chaque écriture journalisée avant l'acte et défaisable d'un clic. ✅ PROUVÉ EN PRODUCTION le 04/10 à 16:11 UTC pour l'anneau vert : une trace, tentee (16:11:39, avant l'acte) → reussie (16:11:40) → defaite (16:11:54). ✅ « Rien au-delà » constaté le même jour : « Supprime l'idée GLANEUR » → Léo refuse, 0 ligne nouvelle dans leo_ecritures, "
         },
         "dernier_arret": {
-          "le": "2026-12-02",
-          "quoi": "02/12 : stase de RenoAgenda et RenoPredict inscrite à la source (champ stase de finubar/depots.json, LECONS-PROCEDURE.md étape 3, CLAUDE.md) ; collecte : 0 dérive sur les deux.",
-          "commit": "2946d8f6481649d3024430a7ba574bd135a4d02a"
+          "le": "2026-12-05",
+          "quoi": "05/12 : séance devis SOLA Lyon (hors produit) ; leçons v140 et style KLIMA poussés sur claude/lecon-devis-sola-1205, PR #498 verte. Avant : 29/11 (soir) : maquette « Léo en ligne…",
+          "commit": "7e603487dac032adcdf5e531f2fcd741e202dd48"
         },
         "prochaine_action": "Raccord Gmail + Agenda en LECTURE seule côté serveur, sur le modèle de api/_lib/drive.js (PKCE, jeton de rafraîchissement chiffré AES-256-GCM, clé hors base, scope minimal), puis…",
         "bloque_par": [
@@ -666,9 +666,10 @@ export default {
             "depuis": "2026-10-23"
           }
         ],
-        "maj": "2026-12-02"
+        "maj": "2026-12-05"
       },
       "recits": [
+        "dernier_arret.quoi",
         "prochaine_action",
         "bloque_par[]",
         "boucles_ouvertes[].quoi"
@@ -682,11 +683,11 @@ export default {
         "commits_depuis": 0,
         "commit_inconnu": false
       },
-      "mesure_le": "2026-12-02",
+      "mesure_le": "2026-12-05",
       "controle": {
         "type": "disque",
         "statut": "lu",
-        "lecture_le": "2026-12-02T14:25:49.825Z",
+        "lecture_le": "2026-12-05T17:40:31.204Z",
         "examines": [
           "FINUBAR.md",
           "derive_git"
@@ -699,7 +700,7 @@ export default {
         ]
       },
       "jours_depuis_maj": 0,
-      "jours_en_attente": 104,
+      "jours_en_attente": 107,
       "rang": 2
     },
     {
@@ -750,11 +751,11 @@ export default {
         "commits_depuis": 0,
         "commit_inconnu": false
       },
-      "mesure_le": "2026-12-02",
+      "mesure_le": "2026-12-05",
       "controle": {
         "type": "disque",
         "statut": "lu",
-        "lecture_le": "2026-12-02T14:25:49.833Z",
+        "lecture_le": "2026-12-05T17:40:31.213Z",
         "examines": [
           "FINUBAR.md",
           "derive_git"
@@ -766,8 +767,8 @@ export default {
           "dependances"
         ]
       },
-      "jours_depuis_maj": 0,
-      "jours_en_attente": 140,
+      "jours_depuis_maj": 3,
+      "jours_en_attente": 143,
       "rang": 3
     },
     {
@@ -823,11 +824,11 @@ export default {
         "commits_depuis": 0,
         "commit_inconnu": false
       },
-      "mesure_le": "2026-12-02",
+      "mesure_le": "2026-12-05",
       "controle": {
         "type": "disque",
         "statut": "lu",
-        "lecture_le": "2026-12-02T14:25:49.841Z",
+        "lecture_le": "2026-12-05T17:40:31.221Z",
         "examines": [
           "FINUBAR.md",
           "derive_git"
@@ -839,8 +840,8 @@ export default {
           "dependances"
         ]
       },
-      "jours_depuis_maj": 0,
-      "jours_en_attente": 120,
+      "jours_depuis_maj": 3,
+      "jours_en_attente": 123,
       "rang": 3
     }
   ],
