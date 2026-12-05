@@ -88,11 +88,12 @@ Brique `zohshia/plateforme-paiement-artisan/` : contrat neutre, moteur détermin
   },
   "dernier_arret": {
     "le": "2026-12-05",
-    "commit": "c4eef97",
+    "commit": "7e603487dac032adcdf5e531f2fcd741e202dd48",
     "quoi": "05/12 : séance devis SOLA Lyon (hors produit) ; leçons v140 et style KLIMA poussés sur claude/lecon-devis-sola-1205, PR #498 verte. Avant : 29/11 (soir) : maquette « Léo en ligne » validée par Paul (écran de Léo, chaîne Léo → orchestrateur RénoBoost → spécialistes, comptes et niveaux de droit) ; premiers comptes : Gmail + Agenda en lecture et brouillon, Stripe laissé ; data.gouv et Context7 restent reportés (28/11). PR #492 en brouillon : design/ est hors déploiement Vercel (.vercelignore l.44), donc captures et non aperçu. La forme graphique est reprise plus tard (Paul)."
   },
   "prochaine_action": "Raccord Gmail + Agenda en LECTURE seule côté serveur, sur le modèle de api/_lib/drive.js (PKCE, jeton de rafraîchissement chiffré AES-256-GCM, clé hors base, scope minimal), puis brouillons ; envoi réel verrouillé. Gate : Paul crée les identifiants OAuth Google — et l'écran de consentement doit être hors mode « test » (jeton à 7 jours sinon : à vérifier à la source officielle). En parallèle sur la file : constater l'en-tête @leo dans une séance neuve ; Sirene dans prospection (ROADMAP-2026-11-28 §3.1) ; propager LECONS v140 dans les 9 dépôts.",
   "bloque_par": [
+    "4 leçons RenoDevis du 15/10 jamais écrites ici (RenoPredict, branche codex/lecons-20261015-v94, f474133) — choix de Paul : lesquelles capitaliser.",
     "Identifiants OAuth Google (Gmail + Agenda) — geste de Paul : créer le client OAuth et choisir le statut de l'écran de consentement ; sans eux, aucun raccord réel.",
     "Fusion de la PR #492 (maquette) — accord de Paul.",
     "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un.",
@@ -269,7 +270,7 @@ Brique `zohshia/plateforme-paiement-artisan/` : contrat neutre, moteur détermin
       "depuis": "2026-08-20"
     }
   ],
-  "maj": "2026-11-28"
+  "maj": "2026-12-05"
 }
 ```
 
