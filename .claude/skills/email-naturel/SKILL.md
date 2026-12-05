@@ -17,6 +17,7 @@ Règles impératives :
   - *Sous-traitant / poseur* : direct, factuel, sans ambiguïté sur prix/date/périmètre.
   - *Partenaire / prospect* : pair-à-pair, concret, sans ton commercial forcé.
   - *Administration* : précis, pièces et références en tête.
+  - *Fournisseur KLIMA (Jérémy)* — style corrigé par Paul le 05/12/2026 : « Bonjour Jérémy, », une phrase de contexte (ville, structure SOLA, pièce, nombre de variantes), « Pourrais-tu me chiffrer : », puis les variantes numérotées avec quantité et référence (« - 1 x groupe MUZ-AY42VG2 »), et « Merci beaucoup, et bonne journée, ». Rien de plus : ni « prix nets », ni consigne sur les générations, ni justification.
 - **Rien d'inventé** : toute date, montant ou référence manquant reste `[à préciser]`. Jamais d'envoi automatique : livrer `Objet` (si email) + corps prêt à copier.
 
 ## Origine
