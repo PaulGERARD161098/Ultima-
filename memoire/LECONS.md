@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v138 2026-11-30 sha256:85f73781e8c5 -->
+<!-- lecons:empreinte v140 2026-12-05 sha256:7840d6de191e -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -46,6 +46,19 @@ neuf copies, et un renvoi mort se lit exactement comme un renvoi valide.
 ---
 
 ## 1. Mesurer, et croire ce qu'on mesure
+
+**UN DEVIS SOLA HORS MOTEUR SE CHIFFRE AVEC LES STANDARDS SOUS LES YEUX, PAS DE MÉMOIRE**
+*(2026-12-05, devis Lepercq, SOLA GROUPE Lyon).* Pour aller vite, j'ai écrit les lignes à la main au lieu de
+passer par `preparerDevisVocal`, sans relire `RenoDevis/docs/STANDARDS-DEVIS-SOLA-IA.md`. Trois devis ont été
+remis à Paul comme bons, et il en a demandé le contrôle. Deux défauts ont cédé. ① **Le support au sol** : j'ai
+pris `RUBBER600` à 51,67 €, alors que son prix d'achat avait expiré le 02/11 et que la règle du 30/11 fixe
+`SUPPORT-SOL-450` à 37 € HT la paire, soit 14,67 € HT de trop par devis. ② **La fiche sous les unités
+intérieures** : il manquait la puissance chaud/froid, le SCOP et le SEER, alors que les cinq informations sont
+obligatoires sous CHAQUE unité (§ « Sous chaque unité »). ⛔ **La règle** : un devis écrit hors moteur commence
+par la relecture des §3 à §5 des standards ; chaque prix est relu à sa source dans `banques_reno` (niveau KLIMA
+ou Icestream, sinon catalogue tarif net, et la date de validité) ; un support, une pompe ou une goulotte non
+écrits par l'artisan ne s'ajoutent qu'en le disant. Le contre-calcul à la main se fait AVANT la remise à
+Paul, pas après sa question.
 
 **UNE COÏNCIDENCE DE CALCUL N'EST PAS UNE PREUVE D'ERREUR** *(2026-11-25, devis Paris P001)*. Un
 brouillon de devis portait des prix de vente égaux à « achat ÷ 0,6 puis + 20 % ». J'ai annoncé à Paul que le
@@ -729,6 +742,13 @@ sur la PR en cours, à cause d'une recette qui lit la date du jour. Une note se 
 dans un prompt de reprise. Et une recette qui dépend de la date du jour reçoit une horloge fixe.
 
 ## 2. Les garde-fous, et leur silence
+
+**MODIFIER UN `SKILL.md` IMPOSE DE REPUBLIER LA PROJECTION DE LÉO, DANS LE MÊME COMMIT**
+*(2026-12-05, Ultima-#498).* J'ai ajouté le style des demandes de prix KLIMA à
+`.claude/skills/email-naturel/SKILL.md` et poussé sans relancer `node outils/publier-competences-leo.mjs`.
+Le job `unit` est tombé (`unit-leo-competences` : « projection périmée »), ce qui a coûté une exécution de CI
+et un commit de rattrapage. ⛔ **La règle** : toute retouche d'une compétence publiée se termine par
+`node outils/publier-competences-leo.mjs` puis `node tests/unit-leo-competences.mjs` en local, avant de pousser.
 
 **PARTAGER LA BIBLIOTHÈQUE D'UN AUTRE COMPTE PAR REDIRECTION D'IDENTIFIANT OUVRE TOUT CE QU'ELLE CONTIENT**
 *(2026-11-30, RenoDevis, compte SOLA AIR PARIS, RenoDevis#644 corrigé par RenoDevis#648).* Pour que Paris réutilise
