@@ -87,13 +87,13 @@ Brique `zohshia/plateforme-paiement-artisan/` : contrat neutre, moteur détermin
     "critere_de_sortie": "Léo écrit sans demander dans l'anneau vert et rien au-delà ; chaque écriture journalisée avant l'acte et défaisable d'un clic. ✅ PROUVÉ EN PRODUCTION le 04/10 à 16:11 UTC pour l'anneau vert : une trace, tentee (16:11:39, avant l'acte) → reussie (16:11:40) → defaite (16:11:54). ✅ « Rien au-delà » constaté le même jour : « Supprime l'idée GLANEUR » → Léo refuse, 0 ligne nouvelle dans leo_ecritures, l'idée est toujours là. ⚠️ Prouvé par ABSENCE d'outil (Léo n'a aucun outil de suppression) — le mécanisme « demander puis agir sur clic » n'a pas d'outil orange à éprouver, il n'est donc PAS prouvé."
   },
   "dernier_arret": {
-    "le": "2026-12-05",
-    "commit": "7e603487dac032adcdf5e531f2fcd741e202dd48",
-    "quoi": "05/12 : séance devis SOLA Lyon (hors produit) ; leçons v140 et style KLIMA poussés sur claude/lecon-devis-sola-1205, PR #498 verte. Avant : 29/11 (soir) : maquette « Léo en ligne » validée par Paul (écran de Léo, chaîne Léo → orchestrateur RénoBoost → spécialistes, comptes et niveaux de droit) ; premiers comptes : Gmail + Agenda en lecture et brouillon, Stripe laissé ; data.gouv et Context7 restent reportés (28/11). PR #492 en brouillon : design/ est hors déploiement Vercel (.vercelignore l.44), donc captures et non aperçu. La forme graphique est reprise plus tard (Paul)."
+    "le": "2026-12-06",
+    "commit": "bcbe1bfcd00f1d0d5b19d332e4dc2f8f25f01337",
+    "quoi": "06/12 : #497 fusionnée (984ff2f), stase de RenoAgenda et RenoPredict à la source ; leçons v141 écrites (3 apports du 15/10) sur claude/magical-fermi-b4wxr8, PR à fusionner."
   },
   "prochaine_action": "Raccord Gmail + Agenda en LECTURE seule côté serveur, sur le modèle de api/_lib/drive.js (PKCE, jeton de rafraîchissement chiffré AES-256-GCM, clé hors base, scope minimal), puis brouillons ; envoi réel verrouillé. Gate : Paul crée les identifiants OAuth Google — et l'écran de consentement doit être hors mode « test » (jeton à 7 jours sinon : à vérifier à la source officielle). En parallèle sur la file : constater l'en-tête @leo dans une séance neuve ; Sirene dans prospection (ROADMAP-2026-11-28 §3.1) ; propager LECONS v140 dans les 9 dépôts.",
   "bloque_par": [
-    "4 leçons RenoDevis du 15/10 jamais écrites ici (RenoPredict, branche codex/lecons-20261015-v94, f474133) — choix de Paul : lesquelles capitaliser.",
+    "Fusion de la PR des leçons v141 (branche claude/magical-fermi-b4wxr8) — accord de Paul.",
     "Identifiants OAuth Google (Gmail + Agenda) — geste de Paul : créer le client OAuth et choisir le statut de l'écran de consentement ; sans eux, aucun raccord réel.",
     "Fusion de la PR #492 (maquette) — accord de Paul.",
     "Secret éventuellement affiché par le cockpit du port 3000 (servi en HTTP clair jusqu'au 29/11) — geste de Paul : le changer s'il y en avait un.",
@@ -102,6 +102,7 @@ Brique `zohshia/plateforme-paiement-artisan/` : contrat neutre, moteur détermin
   ],
   "en_attente_depuis": "2026-08-20",
   "boucles_ouvertes": [
+    {"quoi": "Propagation LEÇONS v141 vers les sept dépôts hors stase : non faite le 06/12. RenoAgenda et RenoPredict sont sautés (stase).", "depuis": "2026-12-06"},
     {
       "quoi": "LÉO EN LIGNE — maquette validée le 29/11 (PR #492, brouillon, design/preview-leo-console.*). Cadrage 6 points validé : interface propre à Léo dans Ultima, chaîne Léo → orchestrateurs de projet (RénoBoost d'abord), comptes par niveau de droit (lecture · brouillon vert ; envoi rouge). Restent : raccord Gmail + Agenda, cartouche d'orchestrateur RénoBoost, forme graphique (à reprendre). Hors périmètre : Stripe, envoi réel.",
       "depuis": "2026-11-29"
@@ -270,7 +271,7 @@ Brique `zohshia/plateforme-paiement-artisan/` : contrat neutre, moteur détermin
       "depuis": "2026-08-20"
     }
   ],
-  "maj": "2026-12-05"
+  "maj": "2026-12-06"
 }
 ```
 
