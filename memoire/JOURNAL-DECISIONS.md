@@ -4995,3 +4995,13 @@ Sur les décisions de 15 h 20 (forme C), la 2a est posée sur la branche de #399
 **Corrigé en séance :** data.gouv et Context7 restent *reportés* (ROADMAP-2026-11-28 §4) — ils avaient été présentés à tort comme des manques à combler. `design/` est dans `.vercelignore` : une maquette de ce dossier ne se déploie pas, elle se montre en captures.
 
 **Fait :** `design/preview-leo-console.{html,css,js}`, PR #492 en brouillon. **Reste :** raccord Gmail + Agenda sur le patron de `api/_lib/drive.js`, après les identifiants OAuth Google (geste de Paul).
+
+## 2026-12-06 — Stase inscrite à la source, leçons du 15/10 arbitrées
+
+**Source :** Paul, 02/12 (cadrage de la séance) : « Qu'aucune séance ne propage plus rien vers ces deux dépôts » ; Paul, 06/12 : « go fusionne #497, et ok pour ta reco sur les leçons ».
+
+**Tranché :** (1) RenoAgenda et RenoPredict sont en stase : champ `stase` dans `finubar/depots.json`, aucune propagation n'y entre, levée par Paul seul. (2) Des quatre leçons RenoDevis du 15/10 restées dans une copie (RenoPredict, commit `f474133`) : la première est écrite sans son paragraphe tarifaire, propre à un compte ; la deuxième est fusionnée dans l'entrée du 29/10 ; la troisième est écrite en version courte ; la quatrième n'est pas capitalisée.
+
+**Fait :** Ultima-#497 fusionnée (`984ff2f`), sur accord de Paul et CI verte sur `9090bc7`. LEÇONS v141 écrites et scellées dans Ultima.
+
+**Reste :** fusion de la PR des leçons v141 (accord de Paul) ; propagation de v141 vers les sept dépôts hors stase, non faite le 06/12.
