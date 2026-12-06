@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v140 2026-12-05 sha256:7840d6de191e -->
+<!-- lecons:empreinte v141 2026-12-06 sha256:e4902dab8348 -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -741,6 +741,8 @@ sur la PR en cours, à cause d'une recette qui lit la date du jour. Une note se 
 (J-7 au plus tard) sur le canal que Paul lit (mail de la sentinelle), avec le geste exact à faire** — jamais seulement
 dans un prompt de reprise. Et une recette qui dépend de la date du jour reçoit une horloge fixe.
 
+⊕ **Un import original ne devient pas un devis recalculé** *(2026-10-15, RenoDevis — écrite ici le 2026-12-06)*. Des montants et des variantes importés ont été lus comme un chiffrage généré, et le total cumulait des choix incompatibles : un total commercial trompeur, puis une réparation ciblée des dossiers. ⇒ Avant de corriger un devis importé, vérifier propriétaire, origine, PDF original et mode commercial. Des alternatives exposent le montant de chaque choix, avec un seul montant de référence sur la carte et aucun cumul ; seuls les blocs d'une même rénovation se récapitulent ensemble. Le nombre de pièces jointes ne décide jamais du mode, et une référence n'est pas une acceptation. La correction des vues actives préserve la source historique et les preuves d'envoi. Contre-exemple : additionner trois offres concurrentes reste faux, même dans un PDF unique. *Leçon restée six semaines dans une copie (RenoPredict, commit f474133) sans jamais entrer dans la source ; reprise sur décision de Paul le 06/12, sans son paragraphe tarifaire, propre à un compte.*
+
 ## 2. Les garde-fous, et leur silence
 
 **MODIFIER UN `SKILL.md` IMPOSE DE REPUBLIER LA PROJECTION DE LÉO, DANS LE MÊME COMMIT**
@@ -984,7 +986,7 @@ un bug dès qu'il y en a deux ; le faire dériver de la cible
 (`basename(chemin)`) — et vérifier que la correction n'introduit pas un import
 manquant, sinon elle jette au lieu d'informer, ce qui est pire.
 
-⊕ **État affiché ≠ acte accompli** *(2026-10-29, RenoDevis)*. Deux devis importés portaient « Envoyé » sans archive d'envoi client ; Paul a dû demander si le client les avait reçus. L'envoi réel n'a été confirmé qu'ensuite par l'archive et la copie du mail. ⇒ Distinguer import, préparation, contrôle, acceptation prestataire, livraison et ouverture. Un statut ne prouve pas l'événement ; une acceptation ne prouve pas la réception. Ne pas renvoyer pour lever un doute : relire d'abord l'opération.
+⊕ **État affiché ≠ acte accompli** *(2026-10-29, RenoDevis)*. Deux devis importés portaient « Envoyé » sans archive d'envoi client ; Paul a dû demander si le client les avait reçus. L'envoi réel n'a été confirmé qu'ensuite par l'archive et la copie du mail. ⇒ Distinguer import, préparation, contrôle, acceptation prestataire, livraison et ouverture. Un statut ne prouve pas l'événement ; une acceptation ne prouve pas la réception. Ne pas renvoyer pour lever un doute : relire d'abord l'opération. *Premier incident le 2026-10-15, même dépôt (ajout du 2026-12-06, décision de Paul) : un envoi accepté, une ouverture et une recette technique allaient servir de preuve de réception et de clôture ; Paul a dû demander pourquoi les boucles restaient ouvertes malgré les livraisons annoncées.* ⇒ Accepté par le transport, livré, ouvert, signé et payé sont cinq états, chacun avec sa preuve. Une CI verte et un aperçu ne prouvent ni le PDF reçu sur le téléphone ni la compréhension d'un vocal réel. Le lot livré et les reliquats se rapportent séparément, chacun avec son prochain geste et son critère de sortie.
 
 **UN TEST QUI PINCE UNE ADRESSE NE DIT RIEN DE CE QU'ELLE SERT** *(2026-09-27, RenoBoost)*.
 `RenoBoost/tests/accueil-v3.test.mjs` exigeait le lien Calendly exact du hero, et il est
@@ -1389,6 +1391,8 @@ pas « est-ce réparé ? » mais **« de quelle famille était ce défaut, et qu
 d'autre en est ? »** — puis on présente la famille entière au garde-fou.
 
 ⊕ **Réparer les données d'un dossier ne prouve pas le parcours suivant** *(2026-10-29, RenoDevis)*. Le HT d'une variante figurait dans le PDF et les données, mais manquait à l'affichage ; correction d'import puis nouvelle vérification nécessaires. Coût : intervention technique avant envoi. ⇒ Séparer « dossier corrigé » et « défaut général corrigé » ; ce dernier exige une création/importation neuve et une reprise, sans réparation manuelle. Cela ne remet pas en cause le nouveau calcul dont Paul confirme le bon fonctionnement.
+
+⊕ **L'accès principal survit aux métadonnées indisponibles** *(2026-10-15, RenoDevis — écrite ici le 2026-12-06)*. Le bouton du canal principal disparaissait quand le fournisseur ne résolvait pas le numéro public : l'accueil était simplifié, et le passage vers la conversation habituelle coupé. ⇒ Une métadonnée facultative se charge sans bloquer l'accès qu'elle accompagne : quand le lien direct manque, un accès application ou web reste proposé. Vérifier l'arrivée directe, l'arrivée après connexion et les anciens liens, puis les états vide et erreur. Contre-exemple : un canal ouvert en base ne prouve pas qu'un lien direct ouvre la bonne conversation sur le téléphone. *Même provenance que la leçon du 15/10 de la famille 1 (RenoPredict, commit f474133) ; reprise en version courte sur décision de Paul le 06/12.*
 
 **UN INVARIANT VRAI ET NON GARDÉ SE CASSE EN SILENCE** *(2026-09-13)*. Deux
 invariants du radar étaient parfaitement respectés et **absolument pas testés** :
