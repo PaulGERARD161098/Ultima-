@@ -53,7 +53,21 @@ export function rechercher({ journal, lecons }, cas) {
     .map(e => ({ score: score([e.cas, ...e.mots_cles, e.constat, e.piste].join(' ')), entree: e }))
     .filter(e => e.score > 0).sort((a, b) => b.score - a.score || a.entree.id.localeCompare(b.entree.id));
   const blocs = lecons.split(/\n(?=\*\*)/);
-  const regles = blocs.map(t => ({ score: score(t), texte: t })).filter(e => e.score > 0).sort((a, b) => b.score - a.score);
+  // Une observation peut employer un vocabulaire métier différent de sa règle.
+  // N'ajouter le bloc par renvoi que si son titre en gras est exact et unique.
+  const cleTitre = titre => titre.replace(/^\*\*|\*\*$/g, '').replace(/\s+/g, ' ').trim();
+  const titres = blocs.map(bloc => cleTitre(bloc.match(/^\*\*([\s\S]*?)\*\*/)?.[1] ?? ''));
+  const lies = new Set();
+  for (const { entree } of observations) {
+    if (entree.statut !== 'relie_a_une_lecon' || !entree.lecon_canonique?.titre) continue;
+    const titre = cleTitre(entree.lecon_canonique.titre);
+    const index = titres.indexOf(titre);
+    if (titre && index >= 0 && titres.lastIndexOf(titre) === index) lies.add(index);
+  }
+  const regles = blocs.map((texte, index) => ({ score: score(texte), texte, index }))
+    .filter(e => e.score > 0 || lies.has(e.index))
+    .sort((a, b) => b.score - a.score)
+    .map(({ score, texte }) => ({ score, texte }));
   return { methode: 'Recherche lexicale ; ni preuve d’analogie ni lecture complète des règles.', observations, regles };
 }
 
