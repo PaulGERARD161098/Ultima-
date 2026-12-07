@@ -1,4 +1,4 @@
-<!-- lecons:empreinte v141 2026-12-06 sha256:e4902dab8348 -->
+<!-- lecons:empreinte v142 2026-12-07 sha256:0a752105dbce -->
 # Leçons à ne pas oublier
 
 > **Source unique des leçons de méthode, pour les dix dépôts.** Demandé par
@@ -744,6 +744,18 @@ dans un prompt de reprise. Et une recette qui dépend de la date du jour reçoit
 ⊕ **Un import original ne devient pas un devis recalculé** *(2026-10-15, RenoDevis — écrite ici le 2026-12-06)*. Des montants et des variantes importés ont été lus comme un chiffrage généré, et le total cumulait des choix incompatibles : un total commercial trompeur, puis une réparation ciblée des dossiers. ⇒ Avant de corriger un devis importé, vérifier propriétaire, origine, PDF original et mode commercial. Des alternatives exposent le montant de chaque choix, avec un seul montant de référence sur la carte et aucun cumul ; seuls les blocs d'une même rénovation se récapitulent ensemble. Le nombre de pièces jointes ne décide jamais du mode, et une référence n'est pas une acceptation. La correction des vues actives préserve la source historique et les preuves d'envoi. Contre-exemple : additionner trois offres concurrentes reste faux, même dans un PDF unique. *Leçon restée six semaines dans une copie (RenoPredict, commit f474133) sans jamais entrer dans la source ; reprise sur décision de Paul le 06/12, sans son paragraphe tarifaire, propre à un compte.*
 
 ## 2. Les garde-fous, et leur silence
+
+**UNE ERREUR QUI N'EXISTE QUE DANS UN JOURNAL N'EST VUE PAR PERSONNE — ET `contains()` SUR DU JSONB VEUT UNE CHAÎNE**
+*(2026-11-30, RenoDevis #641)*. Le bilan du soir de la sentinelle SOLA n'est jamais
+parti du 25 au 29/11 : `.contains("evenements", [{ t: "erreur" }])` est sérialisé par
+postgrest-js en tableau Postgres (`cs.{[object Object]}`), que la base refuse. La
+fonction rattrapait l'exception (« tire et oublie ») et écrivait « statistiques du jour
+illisibles » dans les journaux Vercel, chaque soir, cinq fois. Paul ne l'a appris que par
+une question sans rapport (« pourquoi encore des blocages ? »). ⛔ **Sur une colonne jsonb,
+`contains()` reçoit `JSON.stringify(...)`, jamais un tableau JS** ; et **un garde-fou qui
+avale une panne doit la porter dans le message qu'il envoie** (le battement disait
+`ok:false`, mais aucun écran ni mail ne le relisait). Garde : test de source + sabotage B6
+dans `RenoDevis/tests/sabotage/sentinelle-sola.json`.
 
 **MODIFIER UN `SKILL.md` IMPOSE DE REPUBLIER LA PROJECTION DE LÉO, DANS LE MÊME COMMIT**
 *(2026-12-05, Ultima-#498).* J'ai ajouté le style des demandes de prix KLIMA à
@@ -1807,6 +1819,20 @@ reste vert**, parce que le filet `verrouiller` retirait toute ligne portant un t
 le test vert par accident. On ne le sait qu'en cassant la garde seule.
 
 ## 3. Ce qu'on donne à Paul
+
+**ANNONCER CE QUE L'OUTIL VA FAIRE SANS L'AVOIR LU DANS LE CODE, C'EST ENVOYER UN DEVIS SUR TROIS**
+*(2026-11-30, RenoDevis, envois SOLA du soir, corrigé par RenoDevis#646).* Pour TOURNEBIZE (3 variantes) et TETZLAFF (2),
+la séance a dit à Paul « les variantes partent ensemble dans un seul mail » et a même posé `mode_offres` en base. Le
+regroupement en dossier ne visait que les devis IMPORTÉS en PDF (`estImport`) : chaque devis Devis express est parti
+seul. *Ce que cela a coûté* : deux clients avec une seule option sur trois et une sur deux, trois envois de rattrapage
+(dont un par le mail perso de Paul), une PR et trois relectures le soir même. La relecture indépendante a ensuite
+trouvé un lien client mort au premier envoi groupé, puis un dossier bloqué après un refus du prestataire : deux défauts
+qu'aucun test ne voyait.
+⛔ **La règle** : avant de dire à Paul ce qu'un écran ou un envoi va produire, on le LIT dans le chemin réel (ici
+`chargerDossierImport` → `ordonnerDossier`) ou on le joue sur le cas réel ; sinon on le dit « non vérifié ». Et après
+un envoi, on relit en base ce que chaque client a reçu (`messages_envoyes`, statut de CHAQUE devis), jamais le seul
+devis cliqué. Corollaire mesuré : un dossier ne regroupe que les devis d'un MÊME compte — un devis créé sous le compte
+de Paul pour un client de Matthieu part seul.
 
 **UN INTERRUPTEUR SE RELIT EN BASE AVANT D'ÊTRE CITÉ — PAS DANS LE DOC QUI LE DATE**
 *(2026-11-24, RenoDevis, devis SOMAS).* J'ai écrit à Paul « relances automatiques coupées depuis le
