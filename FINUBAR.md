@@ -1,3 +1,11 @@
+# 7 décembre 2026 — réponse KLIMA intégrée aux devis SOLA Lyon (séance menée depuis RenoDevis et sola-air-paris)
+
+Les devis KLIMA du 07/12 sont versés dans la bibliothèque SOLA (RenoDevis `banques_reno`, révision `1e46b353…`) et dans le catalogue du CRM SOLA Air Paris (30 produits, 44 achats). Devis Lyon 4e et Lyon 8e rechiffrés par le moteur RénoDevis et remis à Paul ; fichiers clients hors dépôt. ⛔ PÉRIMÉ : « intégrer la réponse KLIMA (AY42, AY35) aux devis » du bloc du 05/12 (fait). Reste : le prix KLIMA du groupe MXZ-3F68VF5 (demande en brouillon). Détail : `RenoDevis/FINUBAR.md`, bloc du 07/12.
+
+**Prochaine action :** inchangée pour Ultima.
+
+---
+
 # 5 décembre 2026 — devis clim SOLA Lyon, deux leçons sur les devis et la projection de Léo
 
 Séance de devis SOLA GROUPE (Lyon) menée depuis Ultima : Lepercq (3 devis contrôlés, dossier d'implantation, dossier AG), Ouaissa (2 devis v2 avec pompes de relevage et ligne électrique en option, dossier d'implantation), relances ALM et KLIMA en brouillon. Fichiers clients hors dépôt. Dans le dépôt : leçons v140 (devis hors moteur ; projection des compétences), style KLIMA dans `email-naturel`, PR #498.
